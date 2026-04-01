@@ -1,0 +1,49 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+
+# API Keys and credentials
+*.key
+*.pem
+secrets.json
+
+# Media files (camera captures, temp images)
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+temp_images/
+captures/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Dependencies
+dist/
+build/
+*.egg-info/
