@@ -11,10 +11,14 @@ import time
 import threading
 import sys
 import re
+import os
 import pytesseract
+from datetime import datetime
 from urllib.parse import urlparse
 from flask import Flask, render_template_string, jsonify
 from playwright.sync_api import sync_playwright
+
+LOG_FILE = os.path.join(os.path.dirname(__file__), 'answer_log.txt')
 
 # Import our logic
 from analyze_video import TextDetector, GeminiAnalyzer, FrameProcessor
@@ -51,22 +55,34 @@ HTML_TEMPLATE = """
         }
 
         body {
-            display: grid;
-            place-items: center;
+            display: flex;
             font-family: 'Segoe UI', Arial, sans-serif;
         }
 
-        #answerText {
+        .answer-panel {
+            flex: 1;
+            display: grid;
+            place-items: center;
+        }
+
+        .answer-label {
             font-size: min(20vw, 220px);
             font-weight: 800;
             line-height: 1;
             color: #ffffff;
             user-select: none;
         }
+
+        /* When multiple panels, shrink font */
+        .multi .answer-label {
+            font-size: min(14vw, 180px);
+        }
     </style>
 </head>
 <body>
-    <div id="answerText">?</div>
+    <div class="answer-panel" id="panel0">
+        <div class="answer-label" id="label0">?</div>
+    </div>
 
     <script>
         let lastAnswer = null;
@@ -84,25 +100,42 @@ HTML_TEMPLATE = """
         }
 
         function getTextColor(letter) {
-            return letter === 'E' ? '#111111' : '#FFFFFF';
+            return (letter === 'E' || letter === 'A') ? '#FFFFFF' : '#FFFFFF';
+        }
+
+        function renderPanels(letters) {
+            const body = document.body;
+            body.innerHTML = '';
+            body.classList.toggle('multi', letters.length > 1);
+
+            letters.forEach((letter, i) => {
+                const panel = document.createElement('div');
+                panel.className = 'answer-panel';
+                panel.style.background = getColor(letter);
+
+                const label = document.createElement('div');
+                label.className = 'answer-label';
+                label.textContent = letter;
+                label.style.color = getTextColor(letter);
+
+                panel.appendChild(label);
+                body.appendChild(panel);
+            });
         }
 
         function updateAnswers() {
             fetch('/api/answers')
                 .then(r => r.json())
                 .then(data => {
-                    const answerLetter = (data.latest.answer || '?').toUpperCase();
-                    if (answerLetter === lastAnswer) {
+                    const raw = (data.latest.answer || '?').toUpperCase();
+                    if (raw === lastAnswer) {
                         return;
                     }
-
-                    lastAnswer = answerLetter;
+                    lastAnswer = raw;
                     lastUpdateTime = Date.now();
-                    document.body.style.background = getColor(answerLetter);
 
-                    const answerText = document.getElementById('answerText');
-                    answerText.textContent = answerLetter;
-                    answerText.style.color = getTextColor(answerLetter);
+                    const letters = raw.split(',').map(s => s.trim()).filter(Boolean);
+                    renderPanels(letters);
                 })
                 .catch(() => {});
         }
@@ -110,8 +143,8 @@ HTML_TEMPLATE = """
         // Check for blocked screen every 500ms
         setInterval(() => {
             if (Date.now() - lastUpdateTime > 3000) {
+                renderPanels([]);
                 document.body.style.background = '#000000';
-                document.getElementById('answerText').textContent = '';
             }
         }, 500);
 
@@ -136,6 +169,26 @@ def api_answers():
             'status': current_status,
             'latest': latest_answer.copy()
         })
+
+
+@app.route('/api/log')
+def api_log():
+    """View all logged questions and answers."""
+    if os.path.exists(LOG_FILE):
+        with open(LOG_FILE, 'r') as f:
+            lines = f.readlines()
+        return '<pre>' + ''.join(lines) + '</pre>'
+    return '<pre>No answers logged yet.</pre>'
+
+
+@app.route('/api/test/<answer>')
+def test_answer(answer):
+    """Test endpoint: /api/test/A or /api/test/A,C,E"""
+    global latest_answer, current_status
+    with lock:
+        latest_answer = {'num': 0, 'answer': answer.upper()}
+        current_status = f"TEST -> {answer.upper()}"
+    return jsonify({'ok': True, 'answer': answer.upper()})
 
 
 def extract_top_right_question_number(frame: np.ndarray):
@@ -184,31 +237,41 @@ def analyze_with_question_number(analyzer, frame: np.ndarray, ocr_text: str, seq
 
         image = FrameProcessor.frame_to_image(frame)
         
-        prompt = f"""Analyze the multiple-choice question shown in the image.
+        prompt = f"""Look at the image. Is there a multiple-choice question visible?
 
-IMPORTANT TASKS:
+If there is NO multiple-choice question (e.g. blank screen, loading, menu, results, or any non-question content), respond ONLY with:
+ANSWER: NONE
+
+If there IS a multiple-choice question:
 1. Read the question number from the TOP RIGHT (for example "25 of 30" means question 25).
-2. Determine the correct answer letter.
+2. Read the full question text.
+3. Determine the correct answer(s). Some questions say "select all that apply", "choose two", "choose three", etc. — if so, provide ALL correct answer letters.
 
 OCR text (use as hint only):
 {ocr_text[:180]}
 
 Respond in this EXACT format:
 QUESTION_NUMBER: [number visible in image, or {sequential_num} if not visible]
-ANSWER: [A, B, C, D, or E]"""
+QUESTION_TEXT: [the full question text as shown on screen]
+ANSWER: [one or more letters separated by commas, e.g. A or A,C or B,D,E — or NONE if no question]"""
 
-        response = analyzer.model.generate_content([image, prompt])
+        response = analyzer.client.models.generate_content(
+            model=analyzer.model_name,
+            contents=[image, prompt],
+        )
+        print(f"Gemini raw: {response.text.strip()}")
         return parse_response(response.text, sequential_num)
     
     except Exception as e:
         print(f"Error: {e}")
-        return sequential_num, "ERROR"
+        return sequential_num, "ERROR", ""
 
 
 def parse_response(response_text: str, fallback_num: int) -> tuple:
-    """Parse Gemini response to extract question number and answer."""
+    """Parse Gemini response to extract question number, question text, and answer(s)."""
     q_num = fallback_num
-    answer = "?"
+    q_text = ""
+    answers = []
     
     try:
         for line in response_text.split('\n'):
@@ -217,28 +280,38 @@ def parse_response(response_text: str, fallback_num: int) -> tuple:
             if 'QUESTION_NUMBER:' in line_upper or 'QUESTION NUMBER:' in line_upper:
                 parts = line.split(':')
                 if len(parts) > 1:
-                    # Use first number only ("25 of 30" -> 25, not 2530)
                     match = re.search(r'\b(\d{1,3})\b', parts[1])
                     if match:
                         q_num = int(match.group(1))
             
-            if 'ANSWER:' in line_upper:
+            if 'QUESTION_TEXT:' in line_upper or 'QUESTION TEXT:' in line_upper:
+                parts = line.split(':', 1)
+                if len(parts) > 1:
+                    q_text = parts[1].strip()
+            
+            if 'ANSWER:' in line_upper and 'QUESTION' not in line_upper:
                 parts = line.split(':')
                 if len(parts) > 1:
-                    ans = parts[1].strip().split()[0].upper() if parts[1].strip() else ""
-                    if ans and ans[0] in ['A', 'B', 'C', 'D', 'E']:
-                        answer = ans[0]
+                    raw = parts[1].strip().upper()
+                    if raw == 'NONE' or raw.startswith('NONE'):
+                        return q_num, 'NONE', q_text
+                    for ch in raw:
+                        if ch in ['A', 'B', 'C', 'D', 'E'] and ch not in answers:
+                            answers.append(ch)
         
-        if answer == "?":
+        if not answers:
+            if 'NONE' in response_text.upper():
+                return q_num, 'NONE', q_text
             for char in response_text.upper():
                 if char in ['A', 'B', 'C', 'D', 'E']:
-                    answer = char
+                    answers.append(char)
                     break
                     
     except Exception as e:
         print(f"Parse error: {e}")
     
-    return q_num, answer
+    answer_str = ','.join(answers) if answers else '?'
+    return q_num, answer_str, q_text
 
 
 def stream_analyzer(url: str):
@@ -274,6 +347,7 @@ def stream_analyzer(url: str):
         
         question_count = 0
         last_processed_num = None
+        answered_questions = {}  # q_num -> answer, lock in first answer
         try:
             while True:
                 screenshot_bytes = page.screenshot(type="jpeg", quality=80)
@@ -295,6 +369,7 @@ def stream_analyzer(url: str):
                     target_num = detected_num
                     if target_num != last_processed_num:
                         should_analyze = True
+                        print(f"[OCR] Detected question number: {detected_num}")
                 else:
                     # Fallback when top-right OCR fails.
                     is_new, detected_text = detector.has_new_question(frame)
@@ -302,17 +377,40 @@ def stream_analyzer(url: str):
                         question_count += 1
                         target_num = question_count
                         should_analyze = True
+                        print(f"[FALLBACK] New visual detected, text: {detected_text[:100]}")
 
                 if should_analyze and target_num is not None:
-                    q_num, answer = analyze_with_question_number(analyzer, frame, detected_text, target_num)
-                    last_processed_num = q_num
-                    question_count = max(question_count, q_num)
+                    # If we already answered this question, reuse the locked answer
+                    if target_num in answered_questions:
+                        cached = answered_questions[target_num]
+                        with lock:
+                            latest_answer = {'num': target_num, 'answer': cached['answer']}
+                            current_status = f"Q{target_num} -> {cached['answer']} (cached)"
+                        last_processed_num = target_num
+                        time.sleep(1)
+                        continue
 
-                    with lock:
-                        latest_answer = {'num': q_num, 'answer': answer}
-                        current_status = f"Q{q_num} -> {answer}"
+                    q_num, answer, q_text = analyze_with_question_number(analyzer, frame, detected_text, target_num)
+                    
+                    if answer == 'NONE':
+                        # No question on screen — skip
+                        print("No question detected, skipping")
+                    elif answer == 'ERROR':
+                        print(f"Error for Q{q_num}, will retry")
+                    else:
+                        last_processed_num = q_num
+                        question_count = max(question_count, q_num)
+                        answered_questions[q_num] = {'answer': answer, 'q_text': q_text}
 
-                    print(f"{q_num} {answer.lower()}")
+                        with lock:
+                            latest_answer = {'num': q_num, 'answer': answer}
+                            current_status = f"Q{q_num} -> {answer}"
+
+                        timestamp = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
+                        log_line = f"{timestamp} | Q{q_num} | {answer} | {q_text}"
+                        print(log_line)
+                        with open(LOG_FILE, 'a') as f:
+                            f.write(log_line + '\n')
 
                 time.sleep(1)
                 

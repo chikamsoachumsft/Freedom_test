@@ -14,7 +14,8 @@ import base64
 import time
 from PIL import Image
 import numpy as np
-import google.generativeai as genai
+import google.genai as genai
+from google.genai.types import Part
 import pytesseract
 
 # Configure pytesseract path for Windows
@@ -237,8 +238,8 @@ class GeminiAnalyzer:
         if not GEMINI_API_KEY:
             raise ValueError("GEMINI_API_KEY not set in environment variables")
         
-        genai.configure(api_key=GEMINI_API_KEY)
-        self.model = genai.GenerativeModel('gemini-2.5-flash')
+        self.client = genai.Client(api_key=GEMINI_API_KEY)
+        self.model_name = 'gemini-2.5-flash'
         logger.info("Gemini analyzer initialized")
 
     def analyze_question(self, frame: np.ndarray, question_text: str) -> str:
@@ -266,7 +267,10 @@ Format:
 ANSWER: [letter]
 Explanation: [brief explanation]"""
 
-            response = self.model.generate_content([image, prompt])
+            response = self.client.models.generate_content(
+                model=self.model_name,
+                contents=[image, prompt],
+            )
             return self._parse_response(response.text)
         
         except Exception as e:

@@ -1,0 +1,1040 @@
+2026-04-21 17:49:56 | Q1 | A
+2026-04-21 17:50:09 | Q1 | A
+2026-04-21 17:50:14 | Q1 | A
+2026-04-21 17:50:29 | Q1 | C
+2026-04-21 17:50:35 | Q2 | A,C,D
+2026-04-21 17:50:41 | Q2 | A,C,D
+2026-04-21 17:51:16 | Q2 | A,C,D
+2026-04-21 17:51:30 | Q2 | A,C,D
+2026-04-21 17:51:47 | Q2 | A,C,D
+2026-04-21 17:52:20 | Q2 | A,C,D
+2026-04-21 17:54:40 | Q25 | ERROR
+2026-04-21 17:57:57 | Q47 | ERROR
+2026-04-21 17:58:03 | Q48 | ERROR
+2026-04-21 18:00:02 | Q62 | ERROR
+2026-04-21 18:01:55 | Q73 | ERROR
+2026-04-21 18:03:15 | Q86 | ERROR
+2026-04-21 18:04:57 | Q99 | ERROR
+2026-04-21 18:07:00 | Q112 | A
+2026-04-21 18:13:40 | Q146 | A
+2026-04-21 18:13:46 | Q147 | ERROR
+2026-04-21 18:14:58 | Q157 | ERROR
+2026-04-21 18:15:56 | Q164 | ERROR
+2026-04-21 18:18:57 | Q188 | ERROR
+2026-04-21 18:20:58 | Q206 | ERROR
+2026-04-21 18:21:28 | Q211 | ERROR
+2026-04-21 18:22:00 | Q215 | ERROR
+2026-04-21 18:24:59 | Q231 | ERROR
+2026-04-21 18:27:58 | Q250 | ERROR
+2026-04-21 18:31:36 | Q277 | ERROR
+2026-04-21 18:31:42 | Q1 | A
+2026-04-21 18:31:47 | Q5 | A
+2026-04-21 18:31:56 | Q1 | C
+2026-04-21 18:32:04 | Q281 | C
+2026-04-21 18:32:11 | Q282 | C
+2026-04-21 18:32:22 | Q2 | B,D
+2026-04-21 18:32:37 | Q2 | A,B
+2026-04-21 18:33:16 | Q285 | A
+2026-04-21 18:33:24 | Q5 | B
+2026-04-21 18:33:31 | Q5 | D
+2026-04-21 18:33:41 | Q5 | D
+2026-04-21 18:33:51 | Q6 | D
+2026-04-21 18:34:03 | Q6 | D
+2026-04-21 18:34:09 | Q7 | C
+2026-04-21 18:34:16 | Q7 | C
+2026-04-21 18:34:24 | Q293 | C
+2026-04-21 18:34:31 | Q4 | C
+2026-04-21 18:34:38 | Q295 | C
+2026-04-21 18:34:49 | Q297 | B
+2026-04-21 18:34:55 | Q9 | B
+2026-04-21 18:35:02 | Q9 | B
+2026-04-21 18:35:19 | Q10 | D
+2026-04-21 18:35:26 | Q10 | D
+2026-04-21 18:35:32 | Q11 | A
+2026-04-21 18:35:38 | Q11 | A
+2026-04-21 18:35:45 | Q12 | A,D,E
+2026-04-21 18:35:52 | Q305 | A,D,E
+2026-04-21 18:36:01 | Q306 | A,D,E
+2026-04-21 18:36:09 | Q307 | C,D,E
+2026-04-21 18:36:18 | Q308 | C,D,E
+2026-04-21 18:36:26 | Q14 | C
+2026-04-21 18:36:33 | Q310 | C
+2026-04-21 18:36:45 | Q312 | A
+2026-04-21 18:36:52 | Q313 | A
+2026-04-21 18:37:00 | Q16 | A
+2026-04-21 18:37:06 | Q16 | A
+2026-04-21 18:37:17 | Q17 | A
+2026-04-21 18:37:34 | Q317 | D
+2026-04-21 18:37:42 | Q10 | D
+2026-04-21 18:37:49 | Q16 | A
+2026-04-21 18:37:55 | Q10 | D
+2026-04-21 18:38:02 | Q17 | A
+2026-04-21 18:38:13 | Q323 | B
+2026-04-21 18:38:21 | Q324 | B
+2026-04-21 18:38:26 | Q20 | C
+2026-04-21 18:38:33 | Q19 | B
+2026-04-21 18:38:40 | Q20 | C
+2026-04-21 18:38:50 | Q328 | C
+2026-04-21 18:38:59 | Q21 | B,D
+2026-04-21 18:39:09 | Q330 | B,D
+2026-04-21 18:39:17 | Q331 | B,D
+2026-04-21 18:39:25 | Q22 | B,D
+2026-04-21 18:39:33 | Q22 | B,D
+2026-04-21 18:39:40 | Q334 | B,D
+2026-04-21 18:39:50 | Q335 | B,D
+2026-04-21 18:39:57 | Q336 | B,D
+2026-04-21 18:40:04 | Q23 | D
+2026-04-21 18:40:16 | Q23 | D
+2026-04-21 18:40:23 | Q20 | D
+2026-04-21 18:40:36 | Q24 | B
+2026-04-21 18:40:44 | Q24 | C
+2026-04-21 18:40:52 | Q24 | B
+2026-04-21 18:41:05 | Q23 | D
+2026-04-21 18:41:12 | Q25 | C
+2026-04-21 18:41:18 | Q25 | C
+2026-04-21 18:41:29 | Q26 | C
+2026-04-21 18:41:38 | Q20 | C
+2026-04-21 18:42:27 | Q20 | A
+2026-04-21 18:42:37 | Q350 | A
+2026-04-21 18:42:44 | Q351 | B
+2026-04-21 18:42:54 | Q352 | C
+2026-04-21 18:43:00 | Q353 | B
+2026-04-21 18:43:17 | Q354 | A
+2026-04-21 18:43:25 | Q355 | A
+2026-04-21 18:43:33 | Q356 | A
+2026-04-21 18:43:51 | Q30 | B
+2026-04-21 18:43:59 | Q31 | C,D
+2026-04-21 18:44:05 | Q30 | C
+2026-04-21 18:44:10 | Q30 | B
+2026-04-21 18:44:21 | Q31 | C,D
+2026-04-21 18:44:27 | Q31 | C,D
+2026-04-21 18:44:35 | Q32 | D
+2026-04-21 18:44:42 | Q32 | D
+2026-04-21 18:44:48 | Q33 | D
+2026-04-21 18:44:55 | Q366 | D
+2026-04-21 18:45:02 | Q367 | D
+2026-04-21 18:45:09 | Q368 | D
+2026-04-21 18:45:16 | Q369 | D
+2026-04-21 18:45:27 | Q370 | C
+2026-04-21 18:45:35 | Q371 | D
+2026-04-21 18:45:43 | Q35 | C
+2026-04-21 18:45:54 | Q35 | C
+2026-04-21 18:46:06 | Q35 | C
+2026-04-21 18:46:12 | Q34 | C
+2026-04-21 18:46:20 | Q376 | C
+2026-04-21 18:46:32 | Q377 | C
+2026-04-21 18:46:42 | Q378 | C
+2026-04-21 18:46:50 | Q379 | C
+2026-04-21 18:46:59 | Q380 | C
+2026-04-21 18:47:08 | Q381 | C
+2026-04-21 18:47:18 | Q382 | C
+2026-04-21 18:47:35 | Q36 | D
+2026-04-21 18:47:41 | Q36 | D
+2026-04-21 18:47:48 | Q385 | D
+2026-04-21 18:47:59 | Q386 | D
+2026-04-21 18:48:05 | Q387 | D
+2026-04-21 18:48:11 | Q388 | D
+2026-04-21 18:48:24 | Q390 | A
+2026-04-21 18:48:30 | Q38 | A
+2026-04-21 18:48:37 | Q39 | C
+2026-04-21 18:48:43 | Q393 | C
+2026-04-21 18:48:50 | Q40 | B,C,D
+2026-04-21 18:48:57 | Q395 | B,C,D
+2026-04-21 18:49:05 | Q396 | B,C,D
+2026-04-21 18:49:12 | Q41 | A
+2026-04-21 18:49:20 | Q41 | A
+2026-04-21 18:49:37 | Q42 | B
+2026-04-21 18:49:46 | Q43 | C,E
+2026-04-21 18:49:53 | Q43 | C,E
+2026-04-21 18:49:59 | Q43 | C,E
+2026-04-21 18:50:15 | Q44 | B,D
+2026-04-21 18:50:25 | Q44 | B,D
+2026-04-21 18:50:32 | Q405 | B
+2026-04-21 18:50:38 | Q406 | B
+2026-04-21 18:50:51 | Q46 | C
+2026-04-21 18:51:06 | Q46 | C
+2026-04-21 18:51:15 | Q409 | A,B,D
+2026-04-21 18:51:35 | Q410 | A,B,C
+2026-04-21 18:51:49 | Q411 | A,B,C
+2026-04-21 18:51:55 | Q412 | C
+2026-04-21 18:52:02 | Q413 | C
+2026-04-21 18:52:10 | Q414 | C
+2026-04-21 18:52:19 | Q415 | D,E
+2026-04-21 18:52:27 | Q416 | D,E
+2026-04-21 18:52:39 | Q50 | D
+2026-04-21 18:52:46 | Q50 | D
+2026-04-21 18:52:55 | Q420 | D
+2026-04-21 18:53:11 | Q51 | A
+2026-04-21 18:53:22 | Q51 | D
+2026-04-21 18:53:30 | Q52 | C
+2026-04-21 18:53:35 | Q53 | D
+2026-04-21 18:53:47 | Q54 | A
+2026-04-21 18:53:53 | Q54 | A
+2026-04-21 18:54:03 | Q53 | C
+2026-04-21 18:54:12 | Q53 | C
+2026-04-21 18:54:27 | Q55 | A
+2026-04-21 18:54:38 | Q431 | C,D
+2026-04-21 18:54:47 | Q56 | C
+2026-04-21 18:54:57 | Q56 | C
+2026-04-21 18:55:03 | Q57 | C
+2026-04-21 18:55:09 | Q57 | C
+2026-04-21 18:55:15 | Q57 | C
+2026-04-21 18:55:23 | Q437 | C
+2026-04-21 18:55:36 | Q438 | C
+2026-04-21 18:55:43 | Q439 | C
+2026-04-21 18:55:49 | Q58 | D
+2026-04-21 18:55:55 | Q58 | D
+2026-04-21 18:56:01 | Q58 | D
+2026-04-21 18:56:09 | Q59 | C
+2026-04-21 18:56:35 | Q59 | B
+2026-04-21 18:56:41 | Q60 | D
+2026-04-21 18:56:47 | Q61 | B
+2026-04-21 18:56:53 | Q60 | B
+2026-04-21 18:56:58 | Q60 | B
+2026-04-21 18:57:06 | Q61 | B
+2026-04-21 18:57:12 | Q61 | B
+2026-04-21 18:57:20 | Q61 | B
+2026-04-21 18:57:31 | Q61 | B
+2026-04-21 18:57:37 | Q61 | B
+2026-04-21 18:57:42 | Q62 | C
+2026-04-21 18:57:51 | Q62 | C
+2026-04-21 18:57:56 | Q62 | C
+2026-04-21 18:58:01 | Q63 | D
+2026-04-21 18:58:07 | Q63 | D
+2026-04-21 18:58:16 | Q64 | A
+2026-04-21 18:58:23 | Q64 | A
+2026-04-21 18:58:32 | Q65 | B
+2026-04-21 18:58:40 | Q65 | B
+2026-04-21 18:58:52 | Q66 | A
+2026-04-21 18:58:58 | Q66 | B
+2026-04-21 18:59:16 | Q67 | A
+2026-04-21 18:59:39 | Q66 | D
+2026-04-21 18:59:44 | Q465 | C
+2026-04-21 18:59:49 | Q466 | C
+2026-04-21 18:59:59 | Q467 | ERROR
+2026-04-21 19:00:05 | Q68 | D
+2026-04-21 19:00:12 | Q68 | D
+2026-04-21 19:00:18 | Q69 | B
+2026-04-21 19:00:24 | Q69 | B
+2026-04-21 19:00:31 | Q70 | A
+2026-04-21 19:00:43 | Q71 | D
+2026-04-21 19:00:52 | Q1 | D
+2026-04-21 19:01:00 | Q72 | B
+2026-04-21 19:01:37 | Q72 | A
+2026-04-21 19:01:43 | Q477 | D
+2026-04-21 19:01:51 | Q478 | D
+2026-04-21 19:02:02 | Q74 | A
+2026-04-21 19:02:10 | Q74 | B
+2026-04-21 19:02:27 | Q481 | A
+2026-04-21 19:02:53 | Q482 | C
+2026-04-21 19:02:58 | Q483 | ERROR
+2026-04-21 19:03:03 | Q74 | C
+2026-04-21 19:07:57 | Q507 | ERROR
+2026-04-21 19:22:58 | Q561 | ERROR
+2026-04-24 07:42:02 | Q4 | ERROR | 
+2026-04-24 07:42:08 | Q5 | ERROR | 
+2026-04-24 07:42:12 | Q4 | ERROR | 
+2026-04-24 07:42:21 | Q7 | ERROR | 
+2026-04-24 07:42:31 | Q2 | ERROR | 
+2026-04-24 07:42:35 | Q4 | ERROR | 
+2026-04-24 07:43:30 | Q8 | ERROR | 
+2026-04-24 07:43:34 | Q7 | ERROR | 
+2026-04-24 07:44:24 | Q1 | ERROR | 
+2026-04-24 07:44:32 | Q1 | A | What colour is the sky on a clear day?
+2026-04-24 07:44:38 | Q24 | ERROR | 
+2026-04-24 07:44:42 | Q1 | A | What colour is the sky on a clear day?
+2026-04-24 07:44:47 | Q1 | A | What colour is the sky on a clear day?
+2026-04-24 07:44:53 | Q25 | ERROR | 
+2026-04-24 07:45:01 | Q1 | ERROR | 
+2026-04-24 07:45:05 | Q3 | ERROR | 
+2026-04-24 07:45:09 | Q4 | ERROR | 
+2026-04-24 07:45:13 | Q1 | ERROR | 
+2026-04-24 07:45:17 | Q3 | ERROR | 
+2026-04-24 07:45:31 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table?Please select three options only.
+2026-04-24 07:45:41 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 07:45:46 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 07:45:51 | Q1 | ERROR | 
+2026-04-24 07:45:57 | Q26 | ERROR | 
+2026-04-24 07:46:00 | Q4 | ERROR | 
+2026-04-24 07:46:04 | Q1 | ERROR | 
+2026-04-24 07:46:08 | Q3 | ERROR | 
+2026-04-24 07:46:11 | Q5 | ERROR | 
+2026-04-24 07:46:15 | Q7 | ERROR | 
+2026-04-24 07:46:25 | Q4 | ERROR | 
+2026-04-24 07:46:41 | Q3 | ERROR | 
+2026-04-24 07:46:49 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 07:46:59 | Q9 | ERROR | 
+2026-04-24 07:47:03 | Q1 | ERROR | 
+2026-04-24 07:47:10 | Q3 | ERROR | 
+2026-04-24 07:47:17 | Q9 | ERROR | 
+2026-04-24 07:47:20 | Q1 | ERROR | 
+2026-04-24 07:47:33 | Q9 | ERROR | 
+2026-04-24 07:47:44 | Q3 | ERROR | 
+2026-04-24 07:47:57 | Q4 | ERROR | 
+2026-04-24 07:48:07 | Q1 | ERROR | 
+2026-04-24 07:48:14 | Q4 | ERROR | 
+2026-04-24 07:48:27 | Q1 | ERROR | 
+2026-04-24 07:48:47 | Q3 | ERROR | 
+2026-04-24 07:48:51 | Q1 | ERROR | 
+2026-04-24 07:48:55 | Q3 | ERROR | 
+2026-04-24 07:49:00 | Q7 | ERROR | 
+2026-04-24 07:49:03 | Q3 | ERROR | 
+2026-04-24 07:49:34 | Q1 | ERROR | 
+2026-04-24 07:49:39 | Q4 | ERROR | 
+2026-04-24 07:49:46 | Q9 | ERROR | 
+2026-04-24 07:49:51 | Q1 | ERROR | 
+2026-04-24 07:49:57 | Q3 | ERROR | 
+2026-04-24 07:50:14 | Q1 | ERROR | 
+2026-04-24 07:50:35 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 07:50:41 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 07:50:52 | Q4 | ERROR | 
+2026-04-24 07:50:58 | Q1 | ERROR | 
+2026-04-24 07:51:09 | Q3 | ERROR | 
+2026-04-24 07:51:14 | Q4 | ERROR | 
+2026-04-24 07:51:27 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 07:51:34 | Q3 | ERROR | 
+2026-04-24 07:51:42 | Q1 | ERROR | 
+2026-04-24 07:51:49 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table?
+2026-04-24 07:51:52 | Q1 | ERROR | 
+2026-04-24 07:52:07 | Q27 | ERROR | 
+2026-04-24 07:52:12 | Q28 | ERROR | 
+2026-04-24 07:52:18 | Q1 | ERROR | 
+2026-04-24 07:52:23 | Q4 | ERROR | 
+2026-04-24 07:52:33 | Q29 | ERROR | 
+2026-04-24 07:52:37 | Q1 | ERROR | 
+2026-04-24 07:52:42 | Q3 | ERROR | 
+2026-04-24 07:52:48 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 07:52:58 | Q30 | ERROR | 
+2026-04-24 07:53:03 | Q31 | ERROR | 
+2026-04-24 07:53:07 | Q32 | ERROR | 
+2026-04-24 07:53:12 | Q4 | ERROR | 
+2026-04-24 07:53:20 | Q1 | ERROR | 
+2026-04-24 07:53:26 | Q33 | ERROR | 
+2026-04-24 07:53:32 | Q34 | ERROR | 
+2026-04-24 07:53:37 | Q35 | ERROR | 
+2026-04-24 07:53:44 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 07:54:30 | Q1 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 07:54:38 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table?
+2026-04-24 07:54:44 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 07:55:14 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 07:55:23 | Q1 | A | What colour is the sky on a clear day?
+2026-04-24 07:55:35 | Q1 | A | What colour is the sky on a clear day?
+2026-04-24 07:55:45 | Q1 | A | What colour is the sky on a clear day?
+2026-04-24 07:56:05 | Q1 | A | What colour is the sky on a clear day?
+2026-04-24 07:56:19 | Q1 | A | What colour is the sky on a clear day?
+2026-04-24 07:57:06 | Q1 | A | What colour is the sky on a clear day?
+2026-04-24 07:57:19 | Q11 | A | What colour is the sky on a clear day?
+2026-04-24 07:57:56 | Q12 | A | What colour is the sky on a clear day?
+2026-04-24 07:58:16 | Q13 | A | What colour is the sky on a clear day?
+2026-04-24 07:58:53 | Q1 | A | What colour is the sky?
+2026-04-24 08:12:52 | Q62 | A | Can you hear the music playing?
+2026-04-24 08:13:02 | Q63 | A | Can you hear the music playing?
+2026-04-24 08:13:13 | Q64 | A | Can you hear the music playing?
+2026-04-24 08:13:31 | Q67 | B | Can you hear the music playing?
+2026-04-24 08:13:46 | Q68 | A | Can you hear the music playing?
+2026-04-24 08:13:51 | Q69 | A | Can you hear the music playing?
+2026-04-24 08:13:58 | Q70 | A | Can you hear the music playing?
+2026-04-24 08:14:13 | Q72 | B | Can you hear the music playing?
+2026-04-24 08:14:22 | Q73 | B | Can you hear the music playing?
+2026-04-24 08:20:37 | Q105 | A | Can you see yourself in the video stream?
+2026-04-24 08:34:54 | Q1 | A | Rate your level of proficiency in designing identity, governance, and monitoring solutions, including designing solutions for logging and monitoring, designing authentication and authorization solutions, and designing governance.
+2026-04-24 08:35:31 | Q1 | C | You need to recommend a solution to meet the database backup retention requirements. What should you recommend?
+2026-04-24 08:36:30 | Q1 | A | You need to recommend a solution to meet the database backup retention requirements. What should you recommend?
+2026-04-24 08:36:59 | Q1 | A | You need to recommend a solution to meet the database backup retention requirements. What should you recommend?
+2026-04-24 08:37:06 | Q2 | C | You need to recommend a data storage strategy for WebApp1.
+2026-04-24 08:37:21 | Q2 | A,B,C,D | You need to recommend a data storage strategy for WebApp1. What should you include in the recommendation?
+2026-04-24 08:38:02 | Q2 | D | You need to recommend a data storage strategy for WebApp1. What should you include in the recommendation?
+2026-04-24 08:38:07 | Q2 | B,D | You need to recommend a data storage strategy for WebApp1. What should you include in the recommendation?
+2026-04-24 08:38:19 | Q2 | D | You need to recommend a data storage strategy for WebApp1. What should you include in the recommendation?
+2026-04-24 08:38:36 | Q2 | D | You need to recommend a data storage strategy for WebApp1. What should you include in the recommendation?
+2026-04-24 08:39:43 | Q2 | B,C,D | You need to recommend a data storage strategy for WebApp1.
+2026-04-24 08:40:04 | Q2 | B | You need to recommend a data storage strategy for WebApp1. What should you include in the recommendation?
+2026-04-24 08:40:10 | Q3 | E | You are evaluating the components of the migration to Azure that require you to provision an Azure Storage account.
+2026-04-24 08:41:49 | Q3 | A,B | You are evaluating the components of the migration to Azure that require you to provision an Azure Storage account. For each of the following statements, select Yes if the statement is true. Otherwise, select No. NOTE: Each correct selection is worth one point.
+2026-04-24 08:44:04 | Q5 | A | What should you include in the identity management strategy to support the planned changes?
+2026-04-24 08:44:21 | Q5 | A | What should you include in the identity management strategy to support the planned changes?
+2026-04-24 08:45:07 | Q5 | A | What should you include in the identity management strategy to support the planned changes?
+2026-04-24 08:45:14 | Q5 | A | What should you include in the identity management strategy to support the planned changes?
+2026-04-24 08:45:28 | Q5 | A | What should you include in the identity management strategy to support the planned changes?
+2026-04-24 08:45:52 | Q6 | A | You need to recommend a notification solution for the IT Support distribution group.What should you include in the recommendation?
+2026-04-24 08:46:10 | Q192 | C | What should you include in the recommendation?
+2026-04-24 08:46:20 | Q82 | A | You need to recommend a notification solution for the IT Support distribution group. What should you include in the recommendation?
+2026-04-24 08:49:28 | Q7 | E | From the Azure portal, you create an Azure Migrate project.
+2026-04-24 08:50:00 | Q7 | E | From the Azure portal, you create an Azure Migrate project. You need to prepare the environment to discover and assess the on-premises servers. The solution must minimize administrative effort. Actions: Deploy the Azure Migrate appliance to each on-premises server. Deploy a single instance of the Azure Migrate appliance. Answer Area: 1. From the Azure portal, download the OVA file for the Azure Migrate Discovery and assessment tool. 2. From the Azure portal, download the Azure Migrate appliance.
+2026-04-24 08:50:08 | Q7 | A | From the Azure portal, you create an Azure Migrate project.
+2026-04-24 08:50:25 | Q7 | B | From the Azure portal, you create an Azure Migrate project. You need to prepare the environment to discover and assess the on-premises servers. The solution must minimize administrative effort.
+2026-04-24 08:50:58 | Q7 | B | From the Azure portal, you create an Azure Migrate project.
+2026-04-24 08:51:06 | Q8 | C | You have a Microsoft Dataverse instance named dv1 and an Azure Cosmos DB database named db1.You need to develop a solution to update db1 automatically when a record is updated in dv1. The solution must minimize development effort.What should you include in the solution?
+2026-04-24 08:51:12 | Q8 | A | You have a Microsoft Dataverse instance named dv1 and an Azure Cosmos DB database named db1.
+2026-04-24 08:51:21 | Q8 | C | You have a Microsoft Dataverse instance named dv1 and an Azure Cosmos DB database named db1.
+2026-04-24 08:51:28 | Q8 | C | You have a Microsoft Dataverse instance named dv1 and an Azure Cosmos DB database named db1.
+2026-04-24 08:51:36 | Q8 | C | You have a Microsoft Dataverse instance named dv1 and an Azure Cosmos DB database named db1. You need to develop a solution to update db1 automatically when a record is updated in dv1. The solution must minimize development effort. What should you include in the solution?
+2026-04-24 08:51:53 | Q9 | A | You have an Azure App Service web app named App1 that runs on a Windows App Service plan and is deployed as code.
+2026-04-24 08:52:00 | Q9 | D | You have an Azure App Service web app named App1 that runs on a Windows App Service plan and is deployed as code.
+2026-04-24 08:52:05 | Q9 | A,D | You have an Azure App Service web app named App1 that runs on a Windows App Service plan and is deployed as code. Users report that the webpages of App1 load slowly. You enable diagnostic logging for App1. You need to identify webpage response times by using the Azure portal. The solution must minimize administrative effort. Which logs should you review?
+2026-04-24 08:52:25 | Q9 | A | You have an Azure App Service web app named App1 that runs on a Windows App Service plan and is deployed as code. Users report that the webpages of App1 load slowly. You enable diagnostic logging for App1. You need to identify webpage response times by using the Azure portal. The solution must minimize administrative effort. Which logs should you review?
+2026-04-24 08:52:50 | Q9 | A | You enable diagnostic logging for App1.
+2026-04-24 08:53:00 | Q10 | B,C,D | You plan to deploy an app that will store data across multiple databases. You need to recommend a storage solution for the app. The solution must meet the following requirements:
+2026-04-24 08:53:13 | Q10 | C | You have an Azure subscription. You plan to deploy an app that will store data across multiple databases. You need to recommend a storage solution for the app. The solution must meet the following requirements:
+2026-04-24 08:53:57 | Q10 | C | You have an Azure subscription. You plan to deploy an app that will store data across multiple databases. You need to recommend a storage solution for the app. The solution must meet the following requirements:
+2026-04-24 08:54:08 | Q10 | C | You have an Azure subscription.
+2026-04-24 08:55:51 | Q241 | B | If an on-premises site fails, traffic from the workloads on the virtual networks to the internet must reroute automatically to the other site. What should you include in the recommendation? To answer, select the appropriate options in the answer area. NOTE: Each correct selection is worth one point.
+2026-04-24 08:55:57 | Q242 | B,D,E,A,C | What should you include in the recommendation? To answer, select the appropriate options in the answer area.
+2026-04-24 08:56:19 | Q243 | A,D,B,C | What should you include in the recommendation? To answer, select the appropriate options in the answer area.
+2026-04-24 08:56:30 | Q12 | A | You have an on-premises network and an Azure subscription. The on-premises network has several branch offices.A branch office in Toronto contains a virtual machine named VM1 that is configured as a file server. Users access the shared files on VM1 from all offices.You need to recommend a solution to ensure that the users can access the shared files as quickly as possible if the Toronto branch office is inaccessible.What should you include in the recommendation?
+2026-04-24 08:56:36 | Q12 | A,C | You have an on-premises network and an Azure subscription. The on-premises network has several branch offices. A branch office in Toronto contains a virtual machine named VM1 that is configured as a file server. Users access the shared files on VM1 from all offices. You need to recommend a solution to ensure that the users can access the shared files as quickly as possible if the Toronto branch office is inaccessible. What should you include in the recommendation?
+2026-04-24 08:56:46 | Q12 | A | You have an on-premises network and an Azure subscription. The on-premises network has several branch offices. A branch office in Toronto contains a virtual machine named VM1 that is configured as a file server. Users access the shared files on VM1 from all offices. You need to recommend a solution to ensure that the users can access the shared files as quickly as possible if the Toronto branch office is inaccessible. What should you include in the recommendation?
+2026-04-24 08:58:12 | Q12 | A | You have an on-premises network and an Azure subscription. The on-premises network has several branch offices. A branch office in Toronto contains a virtual machine named VM1 that is configured as a file server. Users access the shared files on VM1 from all offices. You need to recommend a solution to ensure that the users can access the shared files as quickly as possible if the Toronto branch office is inaccessible. What should you include in the recommendation?
+2026-04-24 08:58:22 | Q13 | A | You have an Azure subscription that contains 100 virtual machines in the North Europe Azure region. You replicate the virtual machines to the West Europe region by using Azure Site Recovery. You plan to perform disaster recovery testing once a month. The testing will be performed during an eight-hour period, during which the virtual machines will be accessed, and their functionality validated. The virtual machines will be shut down when testing is not being performed. You need to estimate the costs of the Site Recovery solution per month. Which costs should the estimate include?
+2026-04-24 08:58:31 | Q13 | A | You have an Azure subscription that contains 100 virtual machines in the North Europe Azure region.
+2026-04-24 08:59:03 | Q13 | A,D | You need to estimate the costs of the Site Recovery solution per month. Which costs should the estimate include?
+2026-04-24 08:59:11 | Q13 | D | You replicate the virtual machines to the West Europe region by using Azure Site Recovery. You plan to perform disaster recovery testing once a month. The testing will be performed during an eight-hour period, during which the virtual machines will be accessed, and their functionality validated. The virtual machines will be shut down when testing is not being performed. You need to estimate the costs of the Site Recovery solution per month. Which costs should the estimate include?
+2026-04-24 08:59:19 | Q13 | A | You replicate the virtual machines to the West Europe region by using Azure Site Recovery. You plan to perform disaster recovery testing once a month. The testing will be performed during an eight-hour period, during which the virtual machines will be accessed, and their functionality validated. The virtual machines will be shut down when testing is not being performed. You need to estimate the costs of the Site Recovery solution per month. Which costs should the estimate include?
+2026-04-24 08:59:27 | Q13 | A | You replicate the virtual machines to the West Europe region by using Azure Site Recovery.
+2026-04-24 08:59:43 | Q7 | A | You need to estimate the costs of the Site Recovery solution per month. Which costs should the estimate include?
+2026-04-24 08:59:52 | Q13 | A | You replicate the virtual machines to the West Europe region by using Azure Site Recovery. You plan to perform disaster recovery testing once a month. The testing will be performed during an eight-hour period, during which the virtual machines will be accessed, and their functionality validated. The virtual machines will be shut down when testing is not being performed. You need to estimate the costs of the Site Recovery solution per month. Which costs should the estimate include?
+2026-04-24 09:00:15 | Q14 | E | You have an Azure subscription. The subscription contains multiple virtual machines that run Windows Server and host Failover Clustering workloads. Each cluster contains the drives shown in the following table.
+2026-04-24 09:01:44 | Q14 | A,E,D,B,C | You need to recommend a backup solution for drives P and S. The solution must meet the following requirements:
+2026-04-24 09:02:52 | Q272 | D | You need to recommend a deployment solution for an Azure function that will host a custom API. The solution must meet the following requirements:
+2026-04-24 09:03:09 | Q274 | E,D,A | You need to recommend a deployment solution for an Azure function that will host a custom API. The solution must meet the following requirements:
+2026-04-24 09:03:18 | Q16 | D | You need to design a highly available Azure SQL database that meets the following requirements:
+2026-04-24 09:03:26 | Q16 | D | You need to design a highly available Azure SQL database that meets the following requirements:
+2026-04-24 09:03:42 | Q277 | D | You need to design a highly available Azure SQL database that meets the following requirements:
+2026-04-24 09:03:48 | Q278 | C | You need to design a highly available Azure SQL database that meets the following requirements:
+2026-04-24 09:03:57 | Q279 | C | You need to design a highly available Azure SQL database that meets the following requirements:
+2026-04-24 09:04:24 | Q16 | D | You need to design a highly available Azure SQL database that meets the following requirements:
+2026-04-24 09:04:38 | Q16 | D | You need to design a highly available Azure SQL database that meets the following requirements:
+2026-04-24 09:08:01 | Q18 | B,C | You are developing an app that will read activity logs for an Azure subscription by using Azure Functions. You need to recommend an authentication solution for Azure Functions. The solution must minimize administrative effort. What should you include in the recommendation?
+2026-04-24 09:08:06 | Q18 | B,C | You are developing an app that will read activity logs for an Azure subscription by using Azure Functions. You need to recommend an authentication solution for Azure Functions. The solution must minimize administrative effort. What should you include in the recommendation?
+2026-04-24 09:08:12 | Q18 | B | You are developing an app that will read activity logs for an Azure subscription by using Azure Functions. You need to recommend an authentication solution for Azure Functions. The solution must minimize administrative effort. What should you include in the recommendation?
+2026-04-24 09:08:20 | Q18 | B,C | You are developing an app that will read activity logs for an Azure subscription by using Azure Functions. You need to recommend an authentication solution for Azure Functions. The solution must minimize administrative effort. What should you include in the recommendation?
+2026-04-24 09:08:29 | Q18 | B | You are developing an app that will read activity logs for an Azure subscription by using Azure Functions. You need to recommend an authentication solution for Azure Functions. The solution must minimize administrative effort. What should you include in the recommendation?
+2026-04-24 09:08:46 | Q18 | B | You are developing an app that will read activity logs for an Azure subscription by using Azure Functions. You need to recommend an authentication solution for Azure Functions. The solution must minimize administrative effort. What should you include in the recommendation?
+2026-04-24 09:08:56 | Q19 | A,E,C,D | You have an Azure subscription. The subscription contains Azure virtual machines that run Windows Server and Linux. You need to use Azure Monitor to design an alerting strategy for security-related events. Which Azure Monitor Logs tables should you query? To answer, drag the appropriate tables to the correct log type below. Each table can be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content. NOTE: Each correct selection is worth one point.
+2026-04-24 09:09:23 | Q19 | E,D | You have an Azure subscription. The subscription contains Azure virtual machines that run Windows Server and Linux. You need to use Azure Monitor to design an alerting strategy for security-related events. Which Azure Monitor Logs tables should you query? To answer, drag the appropriate tables to the correct log types. Each table may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.
+2026-04-24 09:09:36 | Q19 | A,E,D,C | Which Azure Monitor Logs tables should you query? To answer, drag the appropriate tables to the correct log types. Each table might be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.
+2026-04-24 09:09:45 | Q19 | A,E,D,C | You have an Azure subscription. The subscription contains Azure virtual machines that run Windows Server and Linux.
+2026-04-24 09:09:59 | Q312 | A,E,D,C | Which Azure Monitor Logs tables should you query? To answer, drag the appropriate tables to the correct log types. Each table can be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.
+2026-04-24 09:10:05 | Q313 | A,E,D,C | Which Azure Monitor Logs tables should you query? To answer, drag the appropriate tables to the correct log types. Each table may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content. NOTE: Each correct selection is worth one point.
+2026-04-24 09:11:57 | Q319 | A,E,D,C | Which Azure Monitor Logs tables should you query? To answer, drag the appropriate tables to the correct log types. Each table may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.
+2026-04-24 09:12:09 | Q20 | A,C,D | You are designing a large Azure environment that will contain many subscriptions. You plan to use Azure Policy as part of a governance solution. To which three scopes can you assign Azure Policy definitions? Each correct answer presents a complete solution. NOTE: Each correct selection is worth one point.
+2026-04-24 09:12:14 | Q20 | A,C,D | You plan to use Azure Policy as part of a governance solution. To which three scopes can you assign Azure Policy definitions? Each correct answer presents a complete solution. NOTE: Each correct selection is worth one point.
+2026-04-24 09:12:21 | Q20 | A,D,E | You plan to use Azure Policy as part of a governance solution. To which three scopes can you assign Azure Policy definitions? Each correct answer presents a complete solution. NOTE: Each correct selection is worth one point.
+2026-04-24 09:12:36 | Q20 | A,D,E | You plan to use Azure Policy as part of a governance solution. To which three scopes can you assign Azure Policy definitions? Each correct answer presents a complete solution. NOTE: Each correct selection is worth one point.
+2026-04-24 09:12:43 | Q20 | A,D,E | To which three scopes can you assign Azure Policy definitions? Each correct answer presents a complete solution. NOTE: Each correct selection is worth one point
+2026-04-24 09:13:04 | Q20 | A,D,E | You are designing a large Azure environment that will contain many subscriptions. You plan to use Azure Policy as part of a governance solution. To which three scopes can you assign Azure Policy definitions? Each correct answer p NOTE: Each correct selection is worth one point.
+2026-04-24 09:13:57 | Q20 | A,D,E | You are designing a large Azure environment that will contain many subscriptions. You plan to use Azure Policy as part of a governance solution. To which three scopes can you assign Azure Policy definitions? Each correct answer presents a complete solution. NOTE: Each correct selection is worth one point.
+2026-04-24 09:14:04 | Q20 | A,D,E | You are designing a large Azure environment that will contain many subscriptions. You plan to use Azure Policy as part of a governance solution. To which three scopes can you assign Azure Policy definitions? Each correct answer presents a complete solution. NOTE: Each correct selection is worth one point.
+2026-04-24 09:14:11 | Q20 | A,D,E | You are designing a large Azure environment that will contain many subscriptions.
+2026-04-24 09:19:05 | Q22 | C | You have multiple Azure subscriptions. You need to ensure that you are notified of planned maintenance in your Azure region if the maintenance will affect the resources in your subscriptions. The solution must minimize administrative effort. What should you use?
+2026-04-24 09:19:11 | Q22 | C | You have multiple Azure subscriptions. You need to ensure that you are notified of planned maintenance in your Azure region if the maintenance will affect the resources in your subscriptions. The solution must minimize administrative effort. What should you use?
+2026-04-24 09:20:37 | Q23 | A,B | You need to recommend a Microsoft Entra ID Identity Governance solution to manage the users in your company's sales department. The solution must meet the following requirements:
+2026-04-24 09:22:22 | Q376 | E,D,A,C | What should you include in the recommendation for each requirement? To an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an
+2026-04-24 09:23:32 | Q24 | E,A,B | You need to recommend a solution that uses role assignment conditions based on the tags assigned to individual resources within the storage accounts.
+2026-04-24 09:23:47 | Q24 | B | You need to recommend a solution that uses role assignment conditions based on the tags assigned to individual resources within the storage accounts. What should you include in the recommendation? To answer, select the appropriate options in the answer area. NOTE: Each correct selection is worth one point.
+2026-04-24 09:24:07 | Q24 | A,B,E,D,C | You need to recommend a solution that uses role assignment conditions based on the tags assigned to individual resources within the storage accounts.
+2026-04-24 09:24:45 | Q390 | B | - Ensure that specific rate limits can be applied to each partner. - Use a minimum of TLS 1.2. What should you do? To answer, select the appropriate options in the answer area. Share the interface by using: Azure API Management. Apply rate limits by using [answer choice] policies: Backend, Inbound, Outbound
+2026-04-24 09:27:37 | Q27 | B | You plan provision to a High Performance Computing (HPC) cluster in Azure that will use a third-party scheduler.
+2026-04-24 09:27:44 | Q27 | B | You plan provision to a High Performance Computing (HPC) cluster in Azure that will use a third-party scheduler. You need to recommend a solution to provision and manage the HPC cluster node. What should you include in the recommendation?
+2026-04-24 09:27:51 | Q415 | B | You plan provision to a High Performance Computing (HPC) cluster in Azure that will use a third-party scheduler. You need to recommend a solution to provision and manage the HPC cluster node. What should you include in the recommendation?
+2026-04-24 09:28:02 | Q416 | C | You plan provision to a High Performance Computing (HPC) cluster in Azure that will use a third-party scheduler. You need to recommend a solution to provision and manage the HPC cluster node. What should you include in the recommendation?
+2026-04-24 09:28:11 | Q27 | C | You plan provision to a High Performance Computing (HPC) cluster in Azure that will use a third-party scheduler. You need to recommend a solution to provision and manage the HPC cluster node. What should you include in the recommendation?
+2026-04-24 09:28:43 | Q27 | B | You plan provision to a High Performance Computing (HPC) cluster in Azure that will use a third-party scheduler. You need to recommend a solution to provision and manage the HPC cluster node. What should-you include in the recommendation?
+2026-04-24 09:29:11 | Q27 | C | You plan provision to a High Performance Computing (HPC) cluster in Azure that will use a third-party scheduler. You need to recommend a solution to provision and manage the HPC cluster node. What should you include in the recommendation?
+2026-04-24 09:29:35 | Q27 | B | You plan provision to a High Performance Computing (HPC) cluster in Azure that will use a third-party scheduler.You need to recommend a solution to provision and manage the HPC cluster node.What should you include in the recommendation?
+2026-04-24 09:31:43 | Q28 | C | You plan to deploy 30 virtual machines to a new Azure subscription. You identify the following technical requirements:
+2026-04-24 09:33:00 | Q29 | B,D | You are designing an Azure solution for an app named App1. App1 has the following components:
+2026-04-24 09:33:48 | Q30 | A | You have an Azure subscription.
+2026-04-24 09:34:37 | Q31 | B | You have an Azure subscription. The subscription contains an app named App1 that uses the resources shown in the following table.
+2026-04-24 09:34:47 | Q31 | A,B | You have an Azure subscription. The subscription contains an app named App1 tftat uses the resources shown in the following table.
+2026-04-24 09:35:00 | Q31 | A | You have an Azure subscription. The subscription contains an app named App1 that uses the resources shown in the following table. You need to recommend a solution to minimize how long it takes for App1 to obtain product details and access user profiles during high data load times. What should you include in the recommendation?
+2026-04-24 09:35:10 | Q31 | C | You need to recommend a solution to minimize how long it takes for App1 to obtain product details and access user profiles during high data load times.
+2026-04-24 09:36:13 | Q31 | C | You need to recommend a solution to minimize how long it takes for App1 to obtain product details and access user profiles during high data load times. What should you include in the recommendation?
+2026-04-24 09:36:38 | Q31 | D | You need to recommend a solution to minimize how long it takes for App1 to obtain product details and access user profiles during high data load times.
+2026-04-24 09:36:43 | Q32 | B | You need to recommend a load balancing solution that will distribute incoming traffic for VMSS1 across NVA1 and NVA2. The solution must minimize administrative effort. What should you include in the recommendation?
+2026-04-24 09:36:57 | Q32 | A | You need to recommend a load balancing solution that will distribute incoming traffic for VMSS1 across NVA1 and NVA2. The solution must minimize administrative effort. What should you include in the recommendation?
+2026-04-24 09:37:13 | Q32 | A | You need to recommend a load balancing solution that will distribute incoming traffic for VMSS1 across NVA1 and NVA2. The solution must minimize administrative effort. What should you include in the recommendation?
+2026-04-24 09:37:18 | Q32 | A | You need to recommend a load balancing solution that will distribute incoming traffic for VMSS1 across NVA1 and NVA2. The solution must minimize administrative effort. What should you include in the recommendation?
+2026-04-24 09:37:34 | Q33 | B | Your on-premises network contains a VMware vCenter server and a three-node ESXi cluster. The cluster hosts two virtual machines: Server1 and Server2 that run Windows Server and have the Web Server role (IIS) installed. Each virtual machine contains five web apps.
+2026-04-24 09:37:57 | Q33 | B | Your on-premises network contains a VMware vCenter server and a three-node ESXi cluster. The cluster hosts two virtual machines named Server1 and Server2 that run Windows Server and have the Web Server role (IIS) installed. Each virtual machine contains five ASP.NET web apps.
+2026-04-24 09:38:02 | Q33 | B | Your on-premises network contains a VMware vCenter server and a three-node ESXi cluster. The cluster hosts two virtual machines named Server1 and Server2 that run Windows Server and have the Web Server role (IIS) installed. Each virtual machine contains five ASP.NET web apps.
+2026-04-24 09:38:24 | Q33 | B | Your on-premises network contains a VMware vCenter server and a three-node ESXi cluster. The cluster hosts two virtual machines named Server1 and Server2 that run Windows Server and have the Web Server role (IIS) installed. Each virtual machine contains live ASP.NET web apps.
+2026-04-24 09:38:31 | Q33 | A,B | Your on-premises network contains a VMware vCenter server and a three-node ESXi cluster. The cluster hosts two virtual machines named Server1 and Server2 that run Windows Server and have the Web Server role (IIS) installed. Each virtual machine contains live ASP.NET web apps.
+2026-04-24 09:39:04 | Q33 | E | Your on-premises network contains a VMware vCenter server and a three-node ESXi cluster. The cluster hosts two virtual machines named Server1 and Server2 that run Windows Server and have the Web Server role (IIS) installed. Each virtual machine contains five ASP.NET web apps.
+2026-04-24 09:39:28 | Q33 | B | Your on-premises network contains a VMware vCenter server and a three-node ESXi cluster. The cluster hosts two virtual machines named Server1 and Server2 that run Windows Server and have the Web Server role (IIS) installed. Each virtual machine contains five ASP.NET web apps.
+2026-04-24 09:39:37 | Q33 | A,E,B,C | Your on-premises network contains a VMware vCenter server and a three-node ESXi cluster. The cluster hosts two virtual machines named Server1 and Server2 that run Windows Server and have the Web Server role (IIS) installed. Each virtual machine contains five ASP.NET web apps.
+2026-04-24 09:41:59 | Q34 | A,E | You are designing a solution to migrate the virtual machines from the VMware environment to an Azure VMware Solution private cloud. You need to recommend which type of connection to use for the migration and the minimum number of hosts required for the Azure VMware Solution private cloud. The solution must minimize costs and provide full integration between the network in the private cloud, the on-premises VMware network, and other Azure virtual networks.
+2026-04-24 09:42:08 | Q34 | E | You are designing a solution to migrate the virtual machines from one VMware environment to an Azure VMware Solution private cloud.
+2026-04-24 09:42:34 | Q34 | E | You have an on-premises VMware environment that contains a vCenter Server instance and two ESXi hosts. You have an Azure subscription. You are designing a solution to migrate the virtual machines from the VMware environment to an Azure VMware Solution private cloud.
+2026-04-24 09:44:42 | Q35 | A | You are developing a multi-tier app named App1 that will be hosted on Azure virtual machines. The peak utilization periods for App1 will be from 8 AM to 9 AM and 4 PM to 5 PM on weekdays. You need to deploy the infrastructure for App1. The solution must meet the following requirements:
+2026-04-24 09:50:05 | Q35 | B | You are developing a multi-tier app named App1 that will be hosted on Azure virtual machines. The peak utilization periods for App1 will be from 8 AM to 9 AM and 4 PM to 5 PM on weekdays. You need to deploy the infrastructure for App1. The solution must meet the following requirements: • Support virtual machines deployed to four availability zones across two Azure regions.
+2026-04-24 09:50:15 | Q37 | A,D | You are designing an app that will include two components. The components will communicate by sending messages via a queue. You need to recommend a solution to process the messages by using a First In, First Out (FIFO) pattern. What should you include in the recommendation?
+2026-04-24 09:50:45 | Q37 | A | You are designing an app that will include two components. The components will communicate by sending messages via a queue.
+2026-04-24 09:51:04 | Q37 | A,D | You are designing an app that will include two components. The components will communicate by sending messages via a queue. You need to recommend a solution to process the messages by using a First In, First Out (FIFO) pattern. What should you include in the recommendation?
+2026-04-24 19:44:17 | Q1 | A | What colour is the sky on a clear day?
+2026-04-24 19:44:44 | Q1 | A | What colour is the sky on a clear day?
+2026-04-24 19:44:52 | Q1 | A | What colour is the sky on a clear day?
+2026-04-24 19:45:10 | Q1 | A | What colour is the sky on a clear day?
+2026-04-24 19:45:42 | Q2 | A | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 19:45:49 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 19:46:10 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 19:46:16 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 19:46:21 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 19:46:26 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 19:46:39 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 19:46:52 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 19:46:57 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 19:47:43 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 19:47:49 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 19:47:56 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table?
+2026-04-24 19:48:12 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 19:48:35 | Q2 | A | Please select three options only.
+2026-04-24 19:48:41 | Q1 | A | What colour is the sky on a clear day?
+2026-04-24 19:48:46 | Q1 | A | What colour is the sky on a clear day?
+2026-04-24 19:52:36 | Q2 | A,C | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 19:52:43 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 19:52:51 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic table? Please select three options only.
+2026-04-24 19:58:49 | Q67 | A | Can you hear the music playing?
+2026-04-24 19:58:55 | Q68 | A | Can you hear the music playing?
+2026-04-24 19:59:16 | Q72 | E | Can you see yourself in the video stream?
+2026-04-24 19:59:24 | Q73 | A | Can you see yourself in the video stream?
+2026-04-24 20:05:25 | Q108 | A | Can you see yourself in the video stream?
+2026-04-24 20:19:47 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-04-24 20:36:24 | Q277 | E | Can you hear the music playing?
+2026-04-24 20:48:49 | Q1 | C | Rate your knowledge of supporting GitHub Enterprise for users and key stakeholders, including troubleshooting common issues, and managing stakeholder-expectations.
+2026-04-24 20:48:55 | Q1 | B | Which of the following is a security drawback of using machine accounts over GitHub Apps?
+2026-04-24 20:49:07 | Q1 | B | Which of the following is a security drawback of using machine accounts over GitHub Apps?
+2026-04-24 20:49:14 | Q2 | B | Which target destination is not currently supported for audit log streaming in GitHub Enterprise?
+2026-04-24 20:49:30 | Q2 | B | Which target destination is not currently supported for audit log streaming in GitHub Enterprise?
+2026-04-24 20:49:46 | Q2 | B | Which target destination is not currently supported for audit log streaming in GitHub Enterprise?
+2026-04-24 20:49:56 | Q2 | B | Which target destination is not currently supported for audit log streaming in GitHub Enterprise?
+2026-04-24 20:50:28 | Q2 | B | Which target destination is not currently supported for audit log streaming in GitHub Enterprise?
+2026-04-24 20:50:38 | Q3 | D | What is one way to responsibly consume GitHub APIs in automation workflows?
+2026-04-24 20:50:53 | Q3 | D | What is one way to responsibly consume GitHub APIs in automation workflows?
+2026-04-24 20:50:59 | Q3 | D | What is one way to responsibly consume GitHub APIs in automation workflows?
+2026-04-24 20:51:07 | Q4 | A | In GitHub Enterprise Server, a user named Alex is added to an Azure AD group that has been mapped to a GitHub team through Team Synchronization. You notice that Alex does NOT appear in the GitHub team. What is the most likely reason?
+2026-04-24 20:51:15 | Q4 | A | In GitHub Enterprise Server, a user named Alex is added to an Azure AD group that has been mapped to a GitHub team through Team Synchronization. You notice that Alex does NOT appear in the GitHub team. What is the most likely reason?
+2026-04-24 20:51:23 | Q4 | A | In GitHub Enterprise Server, a user named Alex is added to an Azure AD group that has been mapped to a GitHub team through Team Synchronization. You notice that Alex does NOT appear in the GitHub team. What is the most likely reason?
+2026-04-24 20:51:29 | Q4 | A | In GitHub Enterprise Server, a user named Alex is added to an Azure AD group that has been mapped to a GitHub team through Team Synchronization. You notice that Alex does NOT appear in the GitHub team. What is the most likely reason?
+2026-04-24 20:51:35 | Q5 | B | Which role has full administrative access to all repositories and settings in a GitHub organization?
+2026-04-24 20:51:41 | Q351 | B | Which role has full administrative access to all repositories and settings in a GitHub organization?
+2026-04-24 20:51:47 | Q352 | B | Which role has full administrative access to all repositories and settings in a GitHub organization?
+2026-04-24 20:51:54 | Q6 | B | Your organization plans to assign permissions to a team of managers. The managers will manage issues and managers must NOT be able to push code. Which permission level should you assign to the managers?
+2026-04-24 20:52:01 | Q6 | B | Your organization plans to assign permissions to a team of managers. The managers will manage issues and pull requests. The managers must NOT be able to push code. Which permission level should you assign to the managers?
+2026-04-24 20:52:07 | Q6 | B | Your organization plans to assign permissions to a team of managers. The managers will manage issues and pull requests. The managers must NOT be able to push code. Which permission level should you assign to the managers?
+2026-04-24 20:52:15 | Q6 | B | Your organization plans to assign permissions to a team of managers. The managers will manage issues and pull requests, but managers must NOT be able to push code. Which permission level should you assign to the managers?
+2026-04-24 20:52:21 | Q6 | B | Your organization plans to assign permissions to a team of managers. The managers will manage issues and pull requests, but managers must NOT be able to push code. Which permission level should you assign to the managers?
+2026-04-24 20:52:31 | Q6 | B | Your organization plans to assign permissions to a team of managers. The managers will manage issues and pull requests, but managers must NOT be able to push code. Which permission level should you assign to the managers?
+2026-04-24 20:52:38 | Q7 | D | You are configuring a standalone self-hosted runner. Your runner needs to use the proxy server, http://proxy.corp, to access https://packages.corp. Which environment variable must be configured for this proxy?
+2026-04-24 20:52:45 | Q7 | D | You are configuring a standalone self-hosted runner. Your runner needs to use the proxy server, http://proxy.corp, to access https://packages.corp. Which environment variable must be configured for this proxy?
+2026-04-24 20:52:53 | Q8 | C | What is the purpose of a SECURITY.md file in a GitHub repository?
+2026-04-24 20:52:59 | Q8 | C | What is the purpose of a SECURITY.md file in a GitHub repository?
+2026-04-24 20:53:06 | Q9 | A | What is the potential consequence of enabling multiple rulesets that apply to the same branch in a repository?
+2026-04-24 20:53:12 | Q9 | A | What is the potential consequence of enabling multiple rulesets that apply to the same branch in a repository?
+2026-04-24 20:53:18 | Q10 | B | Which of the following is NOT included in a GitHub Enterprise Server support bundle?
+2026-04-24 20:53:22 | Q10 | B | Which of the following is NOT included in a GitHub Enterprise Server support bundle?
+2026-04-24 20:53:29 | Q10 | B | Which of the following is NOT included in a GitHub Enterprise Server support bundle?
+2026-04-24 20:53:37 | Q11 | D | Which of the following is a key benefit of using GitHub Marketplace Apps in an enterprise?
+2026-04-24 20:53:59 | Q12 | C | What is required for an OAuth App to request access to a user's private repositories?
+2026-04-24 20:54:20 | Q13 | A | Which statement correctly describes CodeQL scanning in GitHub repositories?
+2026-04-24 20:54:28 | Q13 | A | Which statement correctly describes CodeQL scanning in GitHub repositories?
+2026-04-24 20:54:38 | Q13 | A | Which statement correctly describes CodeQL scanning in GitHub repositories?
+2026-04-24 20:54:45 | Q14 | A,D | Which two statements correctly describe the properties of deploy keys? Each correct answer presents a complete solution.NOTE: Each correct answer is worth one point.A. will only grant access to a single repositoryB. are protected by a passphraseC. will only work on the server they are generated onD. are read-only by default
+2026-04-24 20:54:51 | Q14 | A,D | Which two statements correctly describe the properties of deploy keys? Each correct answer is worth one point.
+2026-04-24 20:55:00 | Q14 | A,D | Which two statements correctly describe the properties of deploy keys? Each correct answer presents a complete solu NOTE: Each correct answer is worth one point.
+2026-04-24 20:55:08 | Q14 | A,D | Which two statements correctly describe the properties of deploy keys? Each correct answer presents a complete solu
+2026-04-24 20:55:17 | Q378 | C | Which of the following satisfies both password and 2FA requirements for GitHub?
+2026-04-24 20:55:27 | Q379 | C | Which of the following satisfies both password and 2FA requirements for GitHub?
+2026-04-24 20:55:48 | Q380 | C | Which of the following satisfies both password and 2FA requirements for GitHub?
+2026-04-24 20:56:13 | Q16 | A | Which tool or workflow would you recommend to ensure consistent development environments across a GitHub Enterprise setup?
+2026-04-24 20:56:20 | Q16 | B | Which tool or workflow would you recommend to ensure consistent development environment setup across development team a GitHub Enterprise setup?
+2026-04-24 20:56:37 | Q10 | D | Which tool or workflow would you recommend to ensure consistent development environment setup across development teams in a GitHub Enterprise setup?
+2026-04-24 20:57:04 | Q17 | A,B | Which two roles can be assigned to people in a team? Each correct answer presents a complete solution.
+2026-04-24 20:57:15 | Q17 | A,B | Which two roles can be assigned to people in a team? Each correct answer presents a complete solution.NOTE: Each correct answer is worth one point.
+2026-04-24 20:57:21 | Q17 | A,B | Which two roles can be assigned to people in a team? Each correct answer presents a complete solution.
+2026-04-24 20:57:28 | Q18 | A | A team member is unable to push to a repository due to a 403-error related to branch protection. What should the Enterprise administrator do first?
+2026-04-24 20:57:37 | Q18 | A | A team member is unable to push to a repository due to a 403-error related to branch protection. What should the Enterprise administrator do first?
+2026-04-24 20:57:44 | Q18 | A | A team member is unable to push to a repository due to a 403-error related to branch protection. What should the Enterprise administrator do first?
+2026-04-24 20:57:50 | Q19 | A | You want to ensure a secret is automatically available to only workflows in internal and private repositories in the organization. Where do you configure the required access policy?
+2026-04-24 20:58:02 | Q19 | A | You want to ensure a secret is automatically available to only workflows in internal and private repositories in the org Where do you configure the required access policy?
+2026-04-24 20:58:23 | Q20 | B | What will happen if Dependabot discovers a vulnerable transitive dependency in a repository?
+2026-04-24 20:58:47 | Q21 | A | Which scenario demonstrates poor CI/CD design for a GitHub Enterprise environment?
+2026-04-24 20:58:53 | Q21 | A | Which scenario demonstrates poor CI/CD design for a GitHub Enterprise environment?
+2026-04-24 20:59:03 | Q22 | B,C | You have a security requirement to always be able to review all audit log activity for the past 90 days. Which two actions should you perform? Each correct answer presents a complete solution. NOTE: Each correct answer is worth one point.
+2026-04-24 20:59:39 | Q398 | A,B | You have a security requirement to always be able to review all git clone activity for the past 90 days.
+2026-04-24 20:59:50 | Q399 | B,C | You have a security requirement to always be able to review all git clone activity for the past 90 days. Which two actions should you perform? Each correct answer presents a complete solution. NOTE: Each correct answer is worth one point.
+2026-04-24 21:00:11 | Q23 | A | Which condition must be met for GitHub to generate a dependency graph for a repository?
+2026-04-24 21:00:17 | Q23 | A | Which condition must be met for GitHub to generate a dependency graph for a repository?
+2026-04-24 21:00:24 | Q23 | A | Which condition must be met for GitHub to generate a dependency graph for a repository?
+2026-04-24 21:00:30 | Q23 | A | Which condition must be met for GitHub to generate a dependency graph for a repository?
+2026-04-24 21:00:36 | Q24 | A | Where can you find the application log files for a self-hosted runner?
+2026-04-24 21:00:43 | Q24 | A | Where can you find the application log files for a self-hosted runner?
+2026-04-24 21:01:00 | Q24 | A | Where can you find the application log files for a self-hosted runner?
+2026-04-24 21:01:10 | Q408 | A | Where can you find the application log files for a self-hosted runner?
+2026-04-24 21:01:26 | Q409 | B | Where can you find the application log files for a self-hosted runner?
+2026-04-24 21:01:39 | Q25 | D | You configure the System for Cross-domain Identity Management (SCIM) for your enterprise using SCIM do each time you add a user to a group that manages GitHub access in your IdP?
+2026-04-24 21:01:48 | Q25 | D | You configure the System for Cross-domain Identity Management (SCIM) for your enterprise using your identity provider (IdP). What does SCIM do each time you add a user to a group that manages GitHub access in your IdP?
+2026-04-24 21:01:57 | Q24 | B | Where can you find the application log files for a self-hosted runner?
+2026-04-24 21:02:04 | Q24 | D | Where can you find the application log files for a self-hosted runner?
+2026-04-24 21:02:14 | Q25 | D | You configure the System for Cross-domain Identity Management (SCIM) for your enterprise using your identity provider (IdP). What does SCIM do each time you add a user to a group that manages GitHub access in your IdP?
+2026-04-24 21:02:21 | Q25 | D | You configure the System for Cross-domain Identity Management (SCIM) for your enterprise using your identity provider (IdP). What do SCIM do each time you add a user to a group that manages GitHub access in your IdP?
+2026-04-24 21:02:37 | Q26 | A | How does GitHub handle secrets found via secret scanning in a public repository?
+2026-04-24 21:02:48 | Q26 | A | How does GitHub handle secrets found via secret scanning in a public repository?
+2026-04-24 21:02:56 | Q26 | A | How does GitHub handle secrets found via secret scanning in a public repository?
+2026-04-24 21:03:03 | Q27 | A | What is a core difference in how GitHub Apps and OAuth Apps are scoped?
+2026-04-24 21:03:28 | Q27 | A | What is a core difference in how GitHub Apps and OAuth Apps are scoped?
+2026-04-24 21:04:02 | Q27 | A | What is a core difference in how GitHub Apps and OAuth Apps are scoped?
+2026-04-24 21:04:19 | Q28 | A | Why would someone choose to configure a security policy?
+2026-04-24 21:04:30 | Q28 | C | Why would someone choose to configure a security policy?
+2026-04-24 21:04:49 | Q29 | A,B | You are an administrator and need to write a script that will change the visibility of all repositories in the organization to pr Which two commands should the script pass to the API endpoint? Each correct answer presents part of the solution. NOTE: Each correct answer is worth one point.
+2026-04-24 21:04:58 | Q29 | A,B | You are an administrator and need to write a script that will change the visibility of all repositories in the organization to private. Which two commands should the script pass to the API endpoint? Each correct answer presents part of the solution.
+2026-04-24 21:05:04 | Q29 | A,B | You are an administrator and need to write a script that will change the visibility of all repositories in the organization to private. Which two commands should the script pass to the API endpoint? Each correct answer presents part of the solution. NOTE: Each correct answer is worth one point.
+2026-04-24 21:05:15 | Q29 | A,B | You are an administrator and need to write a script that will change the visibility of all repositories in the organization to private.
+2026-04-24 21:05:28 | Q430 | A,B,C | You are planning GitHub account management for a healthcare organization with strict compliance requirements.
+2026-04-24 21:05:59 | Q431 | A,B,C | ou are planning GitHub account management for a healthcare organization with strict compliance requirements.
+2026-04-24 21:06:19 | Q432 | B,C | You are planning GitHub account management for a healthcare organization with strict compliance requirements. Which three statements accurately describe GitHub Enterprise Managed Users (EMU) accounts? Each correct answer is worth one point.
+2026-04-24 21:06:27 | Q433 | A,B,E | As a GitHub Enterprise administrator, you need to enable SAML SSO for a single organization. Which three steps are required to successfully implement this configuration? Each correct answer presents part of the solution. NOTE: Each correct answer is worth one point.
+2026-04-24 21:07:28 | Q434 | A,B,E | As a GitHub Enterprise administrator, you need to enable SAML SSO for a single organization. Which three steps are required to successfully implement this configuration? Each correct answer presents part of the solution. NOTE: Each correct answer is worth one point.
+2026-04-24 21:07:37 | Q435 | A,B,E | As a GitHub Enterprise administrator, you need to enable SAML SSO for a single organization. Which three steps are required to successfully implement this configuration? Each correct answer presents part of the solution.
+2026-04-24 21:07:59 | Q32 | A | Which of the following accurately contrasts a GitHub App and a GitHub Action?
+2026-04-24 21:08:07 | Q32 | A | Which of the following accurately contrasts a GitHub App and a GitHub Action?
+2026-04-24 21:08:16 | Q32 | A | Which of the following accurately contrasts a GitHub App and a GitHub Action?
+2026-04-24 21:08:23 | Q32 | A | Which of the following accurately contrasts a GitHub App and a GitHub Action?
+2026-04-24 21:08:30 | Q33 | A,D | Which two responsibilities are responsibilities of a Team Maintainer in a GitHub organization? Each correct answer is worth one point.
+2026-04-24 21:08:39 | Q33 | A,D | Which two responsibilities are responsibilities of a Team Maintainer in a GitHub organization? Each correct answer presents a complete solution.
+2026-04-24 21:08:47 | Q33 | A,D | Which two responsibilities are responsibilities of a Team Maintainer in a GitHub organization? Each correct answer presents a complete solution. NOTE: Each correct answer is worth one point.
+2026-04-24 21:08:57 | Q34 | B | Which of the following best describes how GitHub treats resolved code scanning alerts?
+2026-04-24 21:09:02 | Q34 | B | Which of the following best describes how GitHub treats resolved code scanning alerts?
+2026-04-24 21:09:10 | Q35 | B | What happens when a GitHub App is denied under enterprise policy?
+2026-04-24 21:09:29 | Q35 | B | What happens when a GitHub App is denied under enterprise policy?
+2026-04-24 21:09:40 | Q36 | D | Which Git operation is NOT included in the Git activity audit log?
+2026-04-24 21:09:49 | Q36 | D | Which Git operation is NOT included in the Git activity audit log?
+2026-04-24 21:10:14 | Q37 | D | When comparing a partner identity provider integration with a non-partner identity management solution for GitHub Enterprise Managed Users, which statement is Correct?
+2026-04-24 21:10:31 | Q38 | C | Your organization plans to configure an IP allow list to restrict access to GitHub resources. You want to use GitHub Actions. Which of the following runner types is not supported by this configuration?
+2026-04-24 21:10:41 | Q38 | C | Your organization plans to configure an IP allow list to restrict access to GitHub resources. You want to use GitHub Actions. Which of the following runner types is not supported by this configuration?
+2026-04-24 21:11:35 | Q39 | D | Which new feature does GitHub's billing platform support?
+2026-04-24 21:12:05 | Q39 | A | Which new feature does GitHub's billing platform support?
+2026-04-24 21:12:17 | Q39 | A | Which new feature does GitHub's billing platform support?
+2026-04-24 21:12:30 | Q39 | A | Which new feature does GitHub's billing platform support?
+2026-04-24 21:12:36 | Q40 | D | Which workflow trigger must be included in the order for a workflow to be reusable?
+2026-04-24 21:12:54 | Q40 | B | Which workflow trigger must be included in the order for a workflow to be reusable?
+2026-04-24 21:13:01 | Q40 | D | Which workflow trigger must be included in the order for a workflow to be reusable?
+2026-04-24 21:13:16 | Q41 | A | Which of the following scenarios best illustrates the use of GitHub audit logs?
+2026-04-24 21:13:23 | Q41 | A | Which of the following scenarios best illustrates the use of GitHub audit logs?
+2026-04-24 21:13:31 | Q41 | A | Which of the following scenarios best illustrates the use of GitHub audit logs?
+2026-04-24 21:13:38 | Q42 | C,D | Which two statements characterize a team on GitHub? Each correct answer presents a c
+2026-04-24 21:13:46 | Q464 | C,D | Which two statements characterize a team on GitHub? Each correct answer presents a complete solution. NOTE: Each correct answer is worth one point.
+2026-04-24 21:14:01 | Q42 | C,D | Which two statements characterize a team on GitHub? Each correct answer presents a complete solution. NOTE: Each correct answer is worth one point.
+2026-04-24 21:14:19 | Q43 | A,B | Which two statements describe an organization on GitHub? Each correct answer presents a cNOTE: Each correct answer is worth one point.
+2026-04-24 21:14:26 | Q43 | A,B | Which two statements describe an organization on GitHub? Each correct answer presents a complete NOTE: Each correct-answer is worth one point.
+2026-04-24 21:14:34 | Q43 | A,B | Which two statements describe an organization on GitHub? Each correct answer presents a complete
+2026-04-24 21:14:42 | Q43 | A,B | Which two statements describe an organization on GitHub? Each correct answer presents a complete solution.NOTE: Each correct answer is worth one point.
+2026-04-24 21:15:08 | Q44 | A | What is a key feature of enterprise teams in GitHub?
+2026-04-24 21:15:15 | Q44 | A | What is a key feature of enterprise teams in GitHub?
+2026-04-24 21:15:21 | Q44 | A | What is a key feature of enterprise teams in GitHub?
+2026-04-24 21:15:46 | Q44 | A | What is a key feature of enterprise teams in GitHub?
+2026-04-24 21:15:52 | Q476 | A | What is a key feature of enterprise teams in GitHub?
+2026-04-24 21:16:04 | Q477 | A | What is a key feature of enterprise teams in GitHub?
+2026-04-24 21:16:11 | Q45 | B | Your organization needs a role that can manage billing but does not require access to repositories.
+2026-04-24 21:16:20 | Q45 | B | Your organization needs a role that can manage billing but does not require access to repositories. Wh
+2026-04-24 21:16:27 | Q46 | A,B,C | You are an enterprise owner and need to enforce a policy for GitHub Advanced Security features. Which three policies should you use? Each correct answer presents part of the solution. NOTE: Each correct answer is worth one point. A. Allow for all organizations. B. Allow for new organizations. C. Allow for selected organizations.
+2026-04-24 21:16:52 | Q46 | A,B,C | You are an enterprise owner and need to enforce a policy for GitHub Advanced Security features. Which three policies should you use? Each correct answer presents part of the solution. NOTE: Each correct answer is worth one point. A. Allow for all organizations. B. Allow for new organizations. C. Allow for selected organizations.
+2026-04-24 21:16:58 | Q482 | A,B,C | You are an enterprise owner and need to enforce a policy for [text partially obscured]. Which three policies should you use? Each correct answer presents part of the solution. NOTE: Each correct answer is worth one point.
+2026-04-24 21:17:05 | Q483 | A,B,C | Which three policies should you use? Each correct answer presents part of the solution. NOTE: Each correct answer is worth one point.
+2026-04-24 21:17:16 | Q484 | A,B,C | You are an enterprise owner and need to enforce a policy for GitHub Advanced Security features. Which three policies should you use? Each correct answer presents part of the solution.
+2026-04-24 21:17:21 | Q485 | A,B,C | You are an enterprise owner and need to enforce a policy for GitHub Advanced Security features. Which three policies should you use? Each correct answer presents part of the solution.
+2026-04-24 21:17:27 | Q46 | A,B,C | You are an enterprise owner and need to enforce a policy for GitHub Advanced Security features. Which three policies should you use? Each correct answer presents part of the solution. NOTE: Each correct answer is worth one point.
+2026-04-24 21:17:38 | Q47 | C | What is a key difference between Dependabot security updates and version updates?
+2026-04-24 21:17:56 | Q47 | C | What is the difference between Dependabot security updates and version updates?
+2026-04-24 21:18:03 | Q47 | C | What is a key difference between Dependabot security updates and version updates?
+2026-04-24 21:18:10 | Q47 | C | What is a key difference between Dependabot security updates and version updates?
+2026-04-24 21:18:23 | Q48 | B | Which of the following correctly describes the difference between controlling actions at the enterprise level versus organization level in GitHub?
+2026-04-24 21:18:38 | Q48 | B | Which of the following correctly describes the difference between controlling actions at the enterprise level versus the organization level in GitHub?
+2026-04-24 21:18:54 | Q49 | B | Your organization wants to grant a contractor access to a single repository without making them an organization member. Which of the following is true about the most appropriate option?
+2026-04-24 21:19:02 | Q49 | B | Your organization wants to grant a contractor access to a single repository without making them an organization member. Which of the following is true about the most appropriate option?
+2026-04-24 21:19:52 | Q49 | B | Your organization wants to grant a contractor access to a single repository without making them an organization member. Which of the following is true about the most appropriate option?
+2026-04-24 21:20:04 | Q50 | D | Enterprise Teams and Enterprise Apps are MVP features introduced for improved governance. What is a key benefit of Teams?
+2026-04-24 21:20:24 | Q51 | A,C,D | You have a self-hosted runner installed as a service on a virtual machine. GitHub reports that the runner is offline. What three steps should you complete to troubleshoot the problem? Each correct answer presents part of the solution. NOTE: Each correct answer is worth one point.
+2026-04-24 21:21:02 | Q51 | A,C,D | You have a self-hosted runner installed as a service on a virtual machine. GitHub reports that the runner is offline. What three steps should you complete to troubleshoot the problem? Each correct answer presents part of the solution.
+2026-04-24 21:21:16 | Q51 | A,C | You have a self-hosted runner installed as a service on a virtual machine. GitHub reports that the runner is offline.
+2026-04-24 21:21:26 | Q52 | A,B,C | After configuring SAML SSO for a GitHub organization, which three credentials must be specifically authorized to access the organization's resources? Each correct answer presents a complete solution.
+2026-04-24 21:21:33 | Q52 | A,C,E | After configuring SAML SSO for a GitHub organization, which three credentials must be specifically authorized to work organization's resources? Each correct answer presents a complete solution.
+2026-04-24 21:21:43 | Q52 | A,C,E | After configuring SAML SSO for a GitHub organization, which three credentials must be specifically authorized to work organization's resources? Each correct answer presents a complete solution.
+2026-04-24 21:21:54 | Q52 | A,B,C | After configuring SAML SSO for a GitHub organization, which three credentials must be specifically authorized to work organization's resources? Each correct answer presents a complete solution.
+2026-04-24 21:22:02 | Q52 | A,C,E | After configuring SAML SSO for a GitHub organization, which three credentials must be specifically authorized to work with the organization's resources? Each correct answer presents a complete solution.
+2026-04-24 21:22:41 | Q52 | A,B,C | After configuring SAML SSO for a GitHub organization, which three credentials must be specifically authorized to access organization's resources? (Each correct answer represents a complete solution.)
+2026-04-24 21:22:53 | Q52 | A,C,E | After configuring SAML SSO for a GitHub organization, which three credentials must be specifically authorized to access the organization's resources? Each correct answer presents a complete solution.
+2026-04-24 21:22:59 | Q53 | C | You are an enterprise administrator and need to enforce a “Repository visibility change” policy that allows repository visibility. Which policy should you select?
+2026-04-24 21:23:09 | Q53 | D | You are an enterprise administrator and need to enforce a "Repository visibility change" policy that allows repository members to change the repository's visibility. Which policy should you select?
+2026-04-24 21:23:15 | Q53 | C | You are an enterprise administrator and need to enforce a "Repository visibility change" policy that allows repository members to change the repository's visibility. Which policy should you select?
+2026-04-24 21:23:20 | Q53 | C | You are an enterprise administrator and need to enforce a "Repository visibility change" policy that allows repository members to change the repository's visibility. Which policy should you select?
+2026-04-24 21:23:25 | Q1 | C | You are an enterprise administrator and need to enforce a "Repository visibility change" policy that allows repository members to change repository's visibility. Which policy should you select?
+2026-04-24 21:23:30 | Q517 | C | You are an enterprise administrator and need to enforce a "Repository visibility change" policy that allows repository members to change repository's visibility. Which policy should you select?
+2026-04-24 21:23:35 | Q518 | C | You are an enterprise administrator and need to enforce a "Repository visibility change" policy that allows repository members to change repository's visibility. Which policy should you select?
+2026-04-24 21:23:49 | Q519 | C | You are an enterprise administrator and need to enforce a "Repository visibility change" policy that allows repository members to change repository's visibility. Which policy should you select?
+2026-04-24 21:24:01 | Q521 | C | What is the best method to review the history of a personal access token's usage?
+2026-04-24 21:24:10 | Q522 | C | What is the best method to review the history of a personal access token's usage?
+2026-04-24 21:24:16 | Q523 | C | What is the best method to review the history of a personal access token’s usage?
+2026-04-24 21:24:26 | Q54 | C | What is the best method to review the history of a personal access token's usage?
+2026-04-24 21:24:31 | Q54 | C | What is the best method to review the history of a personal access token’s usage?
+2026-04-24 21:24:58 | Q54 | C | What is the best method to review the history of a personal access token's usage?
+2026-04-24 21:25:04 | Q55 | A,B | Which two tools can be used to remove sensitive data from a repository? Each correct answer presents a NOTE: Each correct answer is worth one point.
+2026-04-24 21:25:14 | Q55 | A,B | Which two tools can be used to remove sensitive data from a repository? Each correct answer presents a NOTE: Each correct answer is worth one point.
+2026-04-24 21:25:27 | Q55 | A,B | Which two tools can be used to remove sensitive data from a repository? Each correct answer presents a NOTE: Each correct answer is worth one point.
+2026-04-24 21:25:32 | Q55 | A,B | Which two tools can be used to remove sensitive data from a repository? Each correct answer presents a NOTE: Each correct answer is worth one point.
+2026-04-24 21:25:39 | Q56 | A | Which of the following must be true for Dependabot to automatically generate security PRs?
+2026-04-24 21:25:57 | Q56 | A | Which of the following must be true for Dependabot to automatically generate security PRs?
+2026-04-24 21:26:06 | Q57 | B,C | An organization wants to restrict an organization-level secret to only three repositories. Which two options should you use? Each correct answer presents part of the solution. NOTE: Each correct answer is worth one point. A. Configure a repository ruleset. B. Use the GitHub CLI to set the secret and specify the repositories. C. Use the GitHub web interface to restrict the secret to specific repositories. D. Use a custom repository property.
+2026-04-24 21:26:37 | Q57 | B,C | An organization wants to restrict an organization-level secret to only three repositories. Which two options should you use? Each correct answer presents part of the solution. NOTE: Each correct answer is worth one point.
+2026-04-24 21:26:58 | Q57 | B,C | An organization wants to restrict an organization-level secret to only three repositories. Which two options should you use? Each correct answer presents part of the solution. NOTE: Each correct answer is worth one point. A. Configure a repository ruleset. B. Use the GitHub CLI to set the secret and specify the repositories. C. Use the GitHub web interface to restrict the secret to specific repositories. D. Use a custom repository property.
+2026-04-24 21:27:08 | Q58 | A | What is a primary benefit of using team synchronization in GitHub Enterprise when using
+2026-04-24 21:27:18 | Q58 | A | What is a primary benefit of using team synchronization in GitHub Enterprise when using a non-managed us
+2026-04-24 21:27:27 | Q58 | A | What is a primary benefit of using team synchronization in GitHub Enterprise when using a non-managed us
+2026-04-24 21:27:39 | Q58 | A | What is a primary benefit of using team synchronization in GitHub Enterprise when using a non-managed user?
+2026-04-24 21:27:49 | Q59 | D | Your organization has multiple teams working on different projects. Which of the following actions would help optimize team and repository management?
+2026-04-24 21:27:56 | Q59 | D | Your organization has multiple teams working on different projects. Which of the following actions would help streamline access management?
+2026-04-24 21:28:03 | Q59 | D | Your organization has multiple teams working on different projects. Which of the following actions would help streamline access management?
+2026-04-24 21:28:11 | Q60 | B | Where can you check within enterprise settings to see how many GitHub Advanced Security seats are being used?
+2026-04-24 21:28:19 | Q60 | B | Where can you check within enterprise settings to see how many GitHub Advanced Security seats are being used?
+2026-04-24 21:28:26 | Q61 | D | What is the first step when sensitive data is accidentally pushed to a public GitHub repository?
+2026-04-24 21:28:39 | Q61 | D | What is the first step when sensitive data is accidentally pushed to a public GitHub repository?
+2026-04-24 21:28:46 | Q61 | D | What is the first step when sensitive data is accidentally pushed to a public GitHub repository?
+2026-04-24 21:29:02 | Q61 | D | What is the first step when sensitive data is accidentally pushed to a public GitHub repository?
+2026-04-24 21:29:10 | Q549 | D | What is the first step when sensitive data is accidentally pushed to a public GitHub repository?
+2026-04-24 21:29:24 | Q550 | D | What is the first step when sensitive data is accidentally pushed to a public GitHub repository?
+2026-04-24 21:29:32 | Q62 | A,C,D | Which three features are included by default in GitHub Enterprise Server? Each correct answer pre
+2026-04-24 21:29:50 | Q552 | C,D,E | Which three features are included by default in GitHub Enterprise Server?
+2026-04-24 21:29:56 | Q74 | A,C,D | Which three features are included by default in GitHub Enterprise Server? Each correct answer prese
+2026-04-24 21:30:02 | Q553 | A,C,D | Which three features are included by default in GitHub Enterprise Server? Each correct answer prese NOTE: Each correct answer is worth one point.
+2026-04-24 21:30:14 | Q554 | A,C,D | Which three features are included by default in GitHub Enterprise Server? Each correct answer prese NOTE: Each correct answer is worth one point.
+2026-04-24 21:30:22 | Q555 | A,C,D | Which three features are included by default in GitHub Enterprise Server? NOTE: Each correct answer is worth one point.
+2026-04-24 21:30:28 | Q556 | B | What feature on GitHub provides a graphical view of token usage over time?
+2026-04-24 21:30:35 | Q557 | B | What feature on GitHub provides a graphical view of token usage over time?
+2026-04-24 21:30:51 | Q64 | C | Which support option is exclusive to GitHub Enterprise customers?
+2026-04-24 21:30:58 | Q559 | C | Which support option is exclusive to GitHub Enterprise customers?
+2026-04-24 21:56:27 | Q614 | A | What is your preferred language for the exam?
+2026-04-24 22:15:43 | Q93 | B | Is this your preferred time zone?
+2026-04-24 22:16:17 | Q652 | B | Is this your preferred time zone?
+2026-06-04 08:32:28 | Q94 | E | Can you see yourself in the video stream?
+2026-06-04 08:32:34 | Q95 | E | Can you see yourself in the video stream?
+2026-06-04 08:32:39 | Q96 | E | Can you see yourself in the video stream?
+2026-06-04 08:32:46 | Q97 | A | Can you see yourself in the video stream?
+2026-06-04 08:47:46 | Q214 | A | Can you hear the music playing?
+2026-06-04 08:47:55 | Q215 | A | Can you hear the music playing?
+2026-06-04 08:48:37 | Q220 | A | Can you see yourself in the video stream?
+2026-06-04 08:53:56 | Q257 | A | Can you see yourself in the video stream?
+2026-06-04 08:54:23 | Q4 | A | Can you see yourself in the video stream?
+2026-06-04 08:54:46 | Q258 | A | Can you see yourself in the video stream?
+2026-06-04 08:55:28 | Q260 | A | Can you see yourself in the video stream?
+2026-06-04 08:56:06 | Q263 | A | Can you see yourself in the video stream?
+2026-06-04 08:56:12 | Q264 | A | Can you see yourself in the video stream?
+2026-06-10 17:59:00 | Q2 | A | What colour is the sky on a clear day?
+2026-06-10 17:59:05 | Q1 | A | What colour is the sky on a clear day?
+2026-06-10 17:59:13 | Q42 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-06-10 17:59:31 | Q42 | A,C,D | Which of these elements are considered a metal by the Periodic Table?
+2026-06-10 18:02:40 | Q1 | A | What colour is the sky on a clear day?
+2026-06-10 18:02:54 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table?
+2026-06-10 18:03:22 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-06-10 18:29:07 | Q176 | B | Can you hear the music playing?
+2026-06-10 18:29:23 | Q177 | B | Can you hear the music playing?
+2026-06-10 18:29:56 | Q179 | E | Can you hear the music playing?
+2026-06-10 18:30:26 | Q180 | A | Can you hear the music playing?
+2026-06-10 18:31:56 | Q186 | A | Can you hear the music playing?
+2026-06-10 18:33:11 | Q187 | A | Can you hear the music playing?
+2026-06-10 18:33:28 | Q189 | A | Can you hear the music playing?
+2026-06-10 18:33:35 | Q190 | E | Can you hear the music playing?
+2026-06-10 18:33:44 | Q191 | E | Can you hear the music playing?
+2026-06-10 19:03:17 | Q7 | E | Can you hear the music playing?
+2026-06-10 19:04:18 | Q393 | A | Can you see yourself in the video stream?
+2026-06-10 19:04:25 | Q394 | A | Can you see yourself in the video stream?
+2026-06-10 19:10:29 | Q1 | B | Rate your level of proficiency in describing GitHub Security Suites, features, and ecosystem, including understanding GitHub Security Suites and architecture, applying secure SDLC and security strategies, detecting, managing, and responding to security alerts, and managing access, governance, and supply chain security.
+2026-06-10 19:10:39 | Q1 | D | Which GitHub repository role provides the minimum permissions required to triage code scanning alerts in a repository?
+2026-06-10 19:10:50 | Q1 | C | Which GitHub repository role provides the minimum permissions required to triage code scanning alerts in a repository?
+2026-06-10 19:10:59 | Q1 | B | Which GitHub repository role provides the minimum permissions required to triage code scanning alerts in a repository?
+2026-06-10 19:11:12 | Q1 | D | Which GitHub repository role provides the minimum permissions required to triage code scanning alerts in a repository?
+2026-06-10 19:11:24 | Q1 | D | Which GitHub repository role provides the minimum permissions required to triage code scanning alerts in a repository?
+2026-06-10 19:11:31 | Q1 | B | Which GitHub repository role provides the minimum permissions required to triage code scanning alerts in a repository?
+2026-06-10 19:11:45 | Q1 | B | Which GitHub repository role provides the minimum permissions required to triage code scanning alerts in a repository?
+2026-06-10 19:11:53 | Q1 | B | Which GitHub repository role provides the minimum permissions required to triage code scanning alerts in a repository?
+2026-06-10 19:12:04 | Q2 | B | What is a security policy?
+2026-06-10 19:12:11 | Q2 | B | What is a security policy?
+2026-06-10 19:12:40 | Q3 | C | Assuming that default security and analysis settings have not been changed at the repository, organization, or enterprise level, which scenario would generate a dependency graph for the repository?
+2026-06-10 19:13:03 | Q3 | C | Assuming that default security and analysis settings have not been changed at the repository, organization, or enterprise level, which scenario would generate a dependency graph for the repository?
+2026-06-10 19:13:11 | Q4 | D | As a repository owner, you want to receive specific notifications, including security alerts, for an individual repository.
+2026-06-10 19:13:35 | Q5 | A,C | Which two features require GitHub Advanced Security to be enabled for internal and private repositories in an organization? Each correct answer presents part of the solution. NOTE: Each correct answer is worth one point.
+2026-06-10 19:13:49 | Q5 | A,C | Which two features require GitHub Advanced Security to be enabled for internal and private repositories in an organization? Each correct answer presents part of the solution.
+2026-06-10 19:13:58 | Q6 | D | By default, which roles can enable Dependabot alerts?
+2026-06-10 19:14:09 | Q6 | D | By default, which roles can enable Dependabot alerts?
+2026-06-10 19:14:36 | Q7 | A,B | Which two workflow events trigger a dependency review? Each correct answer presents a complete solution. NOTE: Each correct answer is worth one point.
+2026-06-10 19:14:43 | Q7 | A,B | Which two workflow events trigger a dependency review? Each correct answer presents a complete solution. NOTE: Each correct answer is worth one point.
+2026-06-10 19:14:51 | Q8 | C | Assuming that no custom Dependabot behavior is configured, who has the ability to merge a pull request created via Dependabot security updates?
+2026-06-10 19:15:06 | Q9 | A,B,C | Which three alerts do you see in the repository's Security tab? Each correct answer presents part of the solution.
+2026-06-10 19:15:19 | Q9 | A,B,C | Which three alerts do you see in the repository's Security tab? Each correct answer presents part of the solution.
+2026-06-10 19:15:26 | Q10 | B | When using CodeQL, what extension stores query suite definitions?
+2026-06-10 19:15:41 | Q11 | B | As a contributor, you discovered a vulnerability in a repository.Where should you look for the instructions on how to report the vulnerability?
+2026-06-10 19:15:47 | Q11 | B | As a contributor, you discovered a vulnerability in a repository. Where should you look for the instructions on how to report the vulnerability?
+2026-06-10 19:16:21 | Q12 | A | Which of the following is the best way to dispose of a compromised secret?
+2026-06-10 19:16:30 | Q12 | A | Which of the following is the best way to dispose of a compromised secret?
+2026-06-10 19:16:37 | Q13 | A | Which of the following features can be used to enforce passing status checks for code scanning and dependency review workflows?
+2026-06-10 19:16:46 | Q13 | A | Which of the following features can be used to enforce passing status checks for code scanning and dependency review workflows?
+2026-06-10 19:16:55 | Q14 | A,D | Which two Watch settings could you use to get Dependabot alert notifications? Each correct answer presents part of the solution.
+2026-06-10 19:17:04 | Q14 | A,D | Which two Watch settings could you use to get Dependabot alert notifications? Each correct answer presents part of the solution. NOTE: Each correct answer is worth one point.
+2026-06-10 19:17:11 | Q14 | A,D | Which two Watch settings could you use to get Dependabot alert notifications? Each correct answer presents part of the solution.
+2026-06-10 19:17:26 | Q15 | B | What is the minimum role needed in order to view the secret scanning alerts list within the Security tab of a repository?
+2026-06-10 19:17:43 | Q16 | C | You have a GitHub repository named Repo1 that runs CodeQL code scanning. Repo1 contains both Java and Kotlin source code. Repo1 generates additional source files during compilation.Recent alerts indicate that Kotlin files cannot be processed without a build.You need to ensure that CodeQL analyzes both the Java files and the Kotlin files and includes the generated source files in the CodeQL database.What should you do?
+2026-06-10 19:18:07 | Q16 | C | You have a GitHub repository named Repo1 that runs CodeQL code scanning. Repo1 contains both Java and Kotlin source code. Repo1 generates additional source files during compilation.
+2026-06-10 19:19:12 | Q17 | A,B,D | By default, which three locations will secret scanning look in a repository in order to execute its job? Each correct answer presents part of the solution. NOTE: Each correct answer is worth one point.
+2026-06-10 19:19:35 | Q17 | A,B,D | By default, which three locations will secret scanning look in a repository in order to execute its job? Each correct answer presents part of the solution.
+2026-06-10 19:19:41 | Q18 | C | Which GitHub security feature should you use to see details of any vulnerable dependency versions within a pull request?
+2026-06-10 19:20:01 | Q18 | C | Which GitHub security feature should you use to see details of any vulnerable dependency versions within a pull request?
+2026-06-10 19:20:28 | Q18 | C | Which GitHub security feature should you use to see details of any vulnerable dependency versions within a pull request?
+2026-06-10 19:20:36 | Q19 | B | You are creating an application that will utilize the code scanning application programming interface (API) to export a repository's alerts into a comma separated values (CSV) file. What scope needs to be included in the GitHub token?
+2026-06-10 19:20:44 | Q19 | B | You are creating an application that will utilize the code scanning application programming interface (API) to export a repository's alerts into a comma separated values (CSV) file.
+2026-06-10 19:20:50 | Q19 | B | You are creating an application that will utilize the code scanning application programming interface (API) to export a repository's alerts into a comma separated values (CSV) file. What scope needs to be included in the GitHub token?
+2026-06-10 19:21:00 | Q19 | B | You are creating an application that will utilize the code scanning application programming interface (API) to export a repository's alerts into a comma separated values (CSV) file. What scope needs to be included in the GitHub token?
+2026-06-10 19:21:59 | Q20 | B | You discover that a specific CodeQL alert is a false positive and must be closed without changing the code. You need to dismiss the alert as a false positive result and add a dismissal comment. How should you complete the GitHub CLI command? To answer, select the appropriate options in the answer area. NOTE: Each correct selection is worth one point.
+2026-06-10 19:22:06 | Q21 | B | You enable secret scanning alerts and secret scanning push protection across all repositories. You review the alerts by using the Overview dashboard of security overview in the GitHub interface. You need to identify only the secret scanning alerts that were generated when push protection was bypassed. Which filter should you use?
+2026-06-10 19:22:16 | Q21 | D | interface. You need to identify only the secret scanning alerts that were generated when push protection was bypassed. Which filter should you use?
+2026-06-10 19:22:30 | Q21 | B | You need to identify only the secret scanning alerts that were generated when push protection was bypassed. Which filter should you use?
+2026-06-10 19:22:50 | Q22 | A | Which of the following statements best describes secret scanning push protection?
+2026-06-10 19:23:02 | Q22 | A | Which of the following statements best describes secret scanning push protection?
+2026-06-10 19:23:17 | Q23 | C | As a developer with write access, you navigate to a code scanning alert in your repository. When will GitHub close this alert?
+2026-06-10 19:23:25 | Q24 | D | What details should you include in your security policy?
+2026-06-10 19:23:34 | Q24 | D | What details should you include in your security policy?
+2026-06-10 19:23:44 | Q25 | B | You have a GitHub Enterprise subscription that contains multiple organizations. Each organization contains repositories that use GitHub Advanced Security.You need to manage code security and analysis policies across all the organizations. The solution must ensure that the organization owners can manage repository membership and day-to-day collaboration within their respective organization.What should you configure?
+2026-06-10 19:23:55 | Q25 | B | You have a GitHub Enterprise subscription that contains multiple organizations. Each organization contains repositories that use GitHub Advanced Security.
+2026-06-10 19:24:03 | Q25 | B | You have a GitHub Enterprise subscription that contains multiple organizations. Each organization contains repositories that use GitHub Advanced Security. You need to manage code security and analysis policies across all the organizations. The solution must ensure that the organization owners can manage repository membership and day-to-day collaboration within their respective organization. What should you configure?
+2026-06-10 19:24:10 | Q25 | B | You have a GitHub Enterprise subscription that contains multiple organizations. Each organization contains repositories that use GitHub Advanced Security. You need to manage code security and analysis policies across all the organizations. The solution must ensure that the organization owners can manage repository membership and day-to-day collaboration within their respective organization. What should you configure?
+2026-06-10 19:24:18 | Q25 | B | You have a GitHub Enterprise subscription that contains multiple organizations. Each organization contains repositories that use GitHub Advanced Security. You need to manage code security and analysis policies across all the organizations. The solution must ensure that the organization owners can manage repository membership and day-to-day collaboration within their respective organization. What should you configure?
+2026-06-10 19:24:26 | Q25 | B | You need to manage code security and analysis policies across all the organizations. The solution must ensure that the organization owners can manage repository membership and day-to-day collaboration within their respective organization. What should you configure?
+2026-06-10 19:24:33 | Q25 | C | You need to manage code security and analysis policies across all the organizations. The solution must ensure that the organization owners can manage repository membership and day-to-day collaboration within their respective organization. What should you configure?
+2026-06-10 19:24:56 | Q26 | A,B,C | can enable code scanning at the organization or repository level. Which three commands should you run in sequence? To answer, move the appropriate commands from the list of commands to the answer area and arrange them in the correct order. NOTE: More than one order of answer choices is correct. You will receive credit for any of the correct orders you select. Commands Run ghe-config app.code-scanning.enabled true. Run ghe-config app.minio.enabled true. Run ghe-config-apply. Run ghe-config app.dependency-graph.enabled true.
+2026-06-10 19:27:49 | Q27 | C | What is code scanning?
+2026-06-10 19:28:02 | Q27 | C | What is code scanning?
+2026-06-10 19:28:16 | Q28 | C | What do you need to do before you can define a custom pattern for a repository?
+2026-06-10 19:28:51 | Q28 | C | What do you need to do before you can define a custom pattern for a repository?
+2026-06-10 19:29:03 | Q29 | D | What are Dependabot security updates?
+2026-06-10 19:29:11 | Q29 | D | What are Dependabot security updates?
+2026-06-10 19:29:50 | Q30 | B | Which patterns are secret scanning validity checks available to?
+2026-06-10 19:30:03 | Q30 | B | Which patterns are secret scanning validity checks available to?
+2026-06-10 19:30:13 | Q31 | A,B,D | What three classifications are used to categorize Dependabot alerts? Each correct answer presents part of the solution. NOTE: Each correct answer is worth one point.
+2026-06-10 19:30:24 | Q31 | A,B,D | What three classifications are used to categorize Dependabot alerts? Each correct answer presents part of the solution. NOTE: Each correct answer is worth one point.
+2026-06-10 19:30:38 | Q32 | C | What does a CodeQL database of your repository contain?
+2026-06-10 19:30:52 | Q33 | D | What is a prerequisite to define a custom pattern for a repository?
+2026-06-10 19:32:40 | Q35 | A | You need to ensure that only the Group1 members can approve or deny push protection bypass requests for Repo1. What should you do in Repo1?
+2026-06-10 19:32:59 | Q35 | A | You have a GitHub organization on GitHub Team that has GitHub Secret Protection enabled. The organization includes a team named Group1 and a repository named Repo1. Repo1 has secret scanning push protection enabled and an organization-level custom security configuration applied.
+2026-06-10 19:33:20 | Q35 | A | Your organization includes a team named Group1 and a repository named Repo1. Repo1 has secret scanning push protection enabled and an organization-level custom security configuration applied.
+2026-06-10 19:33:33 | Q35 | C | You need to ensure that only the Group1 members can approve or deny push protection bypass requests for Repo1. What should you do in Repo1?
+2026-06-10 19:34:57 | Q36 | A,B | You need to ensure that all repositories run a specific CodeQL query pack version during analysis. How should you complete the workflow YAML code? To answer, select the appropriate options in the answer area. NOTE: Each correct selection is worth one point.
+2026-06-10 19:36:06 | Q37 | A | What is the first step you should take to fix an alert in secret scanning?
+2026-06-10 19:36:19 | Q37 | A | What is the first step you should take to fix an alert in secret scanning?
+2026-06-10 19:36:25 | Q38 | A | Which of the following is the most proactive and practical way to prevent new secret scanning alerts?
+2026-06-10 19:36:34 | Q39 | A | Using advanced setup, which code scanning configuration would help detect vulnerabilities before they are added to a shared branch?
+2026-06-10 19:38:48 | Q40 | A | You have a GitHub Enterprise Cloud Organization that uses GitHub Advanced Security code scanning with CodeQL advanced setup.
+2026-06-10 19:38:58 | Q40 | A | You have a GitHub Enterprise Cloud Organization that uses GitHub Advanced Security code scanning with CodeQL advanced setup.The security engineering team at your company maintains a private repository named Repo1 that stores custom CodeQL queries and query suites for multiple languages.You discover that changes to the custom queries can introduce noisy results and break existing tests. The regressions are detected only after the queries are deployed to production repositories.You add a workflow step that runs the following CodeQL CLI command.codeql test run ./testsYou need to ensure that the workflow fails when query tests detect regressions.What should you configure in the workflow?
+2026-06-10 19:39:23 | Q40 | A | You have a GitHub Enterprise Cloud Organization that uses GitHub Advanced Security code scanning with CodeQL advanced setup. The security engineering team at your company maintains a private repository named Repo1 that stores custom CodeQL queries and query suites for multiple languages. You discover that changes to the custom queries can introduce noisy results and break existing tests. The regressions are detected only after the queries are deployed to production repositories. You add a workflow step that runs CodeQL query tests on every pull request (PR). The step runs the following CodeQL CLI command. codeql test run ./tests You need to ensure that the workflow fails when query tests detect regressions. What should you configure in the workflow?
+2026-06-10 19:39:32 | Q40 | A | CLI command.
+2026-06-10 19:39:39 | Q40 | A | CLI command.
+2026-06-10 19:40:14 | Q41 | A,D | Which two of the following is required to block the merge of a pull request containing critical vulnerabilities? Each correct answer presents part of the solution.
+2026-06-10 19:40:23 | Q42 | C | Which key is required in the update settings of the Dependabot configuration file?
+2026-06-10 19:40:47 | Q43 | B | In the pull request, how can developers avoid adding new dependencies with known vulnerabilities?
+2026-06-10 19:40:54 | Q43 | C | In the pull request, how can developers avoid adding new dependencies with known vulnerabilities?
+2026-06-10 19:41:00 | Q43 | B | In the pull request, how can developers avoid adding new dependencies with known vulnerabilities?
+2026-06-10 19:41:31 | Q43 | A | In the pull request, how can developers avoid adding new dependencies with known vulnerabilities?
+2026-06-10 19:41:41 | Q44 | B,C,E | Which three steps should you follow to integrate CodeQL into a third-party continuous integration system? Each correct answer presents part of the solution. NOTE: Each correct answer is worth one point.
+2026-06-10 19:42:00 | Q44 | B | Which three steps should you follow to integrate CodeQL into a third-party continuous integration system? Each correct answer presents part of the solution. NOTE: Each correct answer is worth one point.
+2026-06-10 19:42:08 | Q44 | B,C,E | Which three steps should you follow to integrate CodeQL into a third-party continuous integration system? Each correct answer presents part of the solution. NOTE: Each correct answer is worth one point.
+2026-06-10 19:42:23 | Q45 | A | You have a GitHub Enterprise Cloud Organization that contains public repositories and uses GitHub Advanced Security. You need to detect vulnerability and secrets for the repositories. The solution must minimize costs. What should you use?
+2026-06-10 19:42:45 | Q45 | D | You have a GitHub Enterprise Cloud Organization that contains public repositories and uses GitHub Advanced Security.
+2026-06-10 19:43:00 | Q45 | A | You have a GitHub Enterprise Cloud Organization that contains public repositories and uses GitHub Advanced Security. You need to detect vulnerability and secrets for the repositories. The solution must minimize costs. What should you use?
+2026-06-10 19:43:18 | Q46 | A,C | Which of the following formats are used to describe a code scanning alert from CodeQL?
+2026-06-10 19:43:26 | Q48 | A | A secret scanning alert should be closed as "used in tests" when a secret is:
+2026-06-10 19:43:35 | Q48 | A | A secret scanning alert should be closed as "used in tests" when a secret is:
+2026-06-10 19:44:12 | Q49 | B | additional query packs defined in the configuration file for both languages.
+2026-06-10 19:44:21 | Q50 | B | The autobuild step in the CodeQL workflow has failed. What should you do?
+2026-06-10 19:44:28 | Q50 | B | The autobuild step in the CodeQL workflow has failed. What should you do?
+2026-06-10 19:45:19 | Q51 | A | You need to create a security campaign to remediate cross-site scripting (XSS) vulnerabilities identified by code scanning. The campaign must meet the following requirements:
+2026-06-10 19:45:59 | Q52 | C | Which of the following benefits do code scanning, secret scanning, and dependency review provide?
+2026-06-10 19:46:08 | Q52 | C | Which of the following benefits do code scanning, secret scanning, and dependency review provide?
+2026-06-10 19:48:33 | Q54 | D | What role is required to change a repository's code scanning severity threshold that fails a pull request status check?
+2026-06-10 19:48:39 | Q595 | D | What role is required to change a repository's code scanning severity threshold that fails a pull request status check?
+2026-06-10 19:48:48 | Q596 | D | What role is required to change a repository's code scanning severity threshold that fails a pull request status check?
+2026-06-10 19:48:56 | Q54 | D | What role is required to change a repository's code scanning severity threshold that fails a pull request status check?
+2026-06-10 19:49:03 | Q598 | B | Which syntax in a query suite tells CodeQL to look for one or more specifi
+2026-06-10 19:49:12 | Q599 | A | Which syntax in a query suite tells CodeQL to look for one or more specified .ql files?
+2026-06-10 19:49:20 | Q56 | C | You are managing code scanning alerts for your repository. You receive an alert highlighting a problem with data flow. What do you click for additional context on the alert?
+2026-06-10 19:49:29 | Q56 | C | You are managing code scanning alerts for your repository. You receive an alert highlighting a problem with data flow. What do you click for additional context on the alert?
+2026-06-10 19:49:36 | Q56 | C | You are managing code scanning alerts for your repository. You receive an alert highlighting a problem with data flow. What do you click for additional context on the alert?
+2026-06-10 19:49:55 | Q56 | C | You are managing code scanning alerts for your repository.You receive an alert highlighting a problem with data flow.What do you click for additional context on the alert?
+2026-06-10 19:50:24 | Q57 | C | What filter or sort settings can be used to prioritize the secret scanning alerts that present the most risk?
+2026-06-10 19:50:34 | Q57 | C | What filter or sort settings can be used to prioritize the secret scanning alerts most risk?
+2026-06-10 19:50:41 | Q57 | C | What filter or sort settings can be used to prioritize the secret scanning alerts that present the most risk?
+2026-06-10 19:51:03 | Q58 | A | You have a GitHub Enterprise Cloud Organization that contains a private repository named Repo1 and has GitHub Secret Protection enabled. Repo1 contains a workflow that writes an access key ID to config.txt and a secret access key to secrets.txt. Repo1 has secret scanning push protection enabled.You discover that a developer at your company was able to push changes that contain both the access key ID and the secret access key without the push being blocked.What is the cause of the issue?
+2026-06-10 19:51:33 | Q58 | A | You have a GitHub Enterprise Cloud Organization that contains a private repository named Repo1 and has GitHub Secret Protection enabled. Repo1 contains a workflow that writes an access key ID to config.txt and a secret access key to secrets.txt. Repo1 has secret scanning push protection enabled. You discover that a developer at your company was able to push changes that contain both the access key ID and the secret access key without the push being blocked. What is the cause of the issue?
+2026-06-10 19:52:14 | Q58 | B | You have a GitHub Enterprise Cloud organization that contains a private repository and has GitHub Secret Protection enabled. Repo1 contains a workflow that writes an access key ID to config.txt and a secret access key to secrets.txt. Repo1 has secret scanning push protection enabled. You discover that a developer at your company was able to push changes that contain both the access key ID and the secret access key without the push being blocked. What is the cause of the issue?
+2026-06-10 19:52:25 | Q59 | B | Which CodeQL query suite provides queries of lower severity than the default query suite?
+2026-06-10 19:52:33 | Q60 | A | Assuming that notification settings and Dependabot alert recipients have not been customized, which user account setting should you use to get an alert when a vulnerability is detected in one of your repositories?
+2026-06-10 19:52:53 | Q61 | B | Assuming there is no custom Dependabot behavior configured, where possible, what does Dependabot do after sending an alert about a vulnerable dependency in a repository?
+2026-06-10 19:53:20 | Q62 | A | What happens when you enable secret scanning on a private repository?
+2026-06-10 19:53:39 | Q63 | A | What is the purpose of push protection?
+2026-06-10 19:53:56 | Q64 | A,B | When configuring code scanning with CodeQL, what are the two options for specifying additional queries? Each correct answer presents part of the solution. NOTE: Each correct answer is worth one point.
+2026-06-10 19:54:03 | Q64 | A,B | When configuring code scanning with CodeQL, what are the two options for specifying additional queries? Each correct answer presents part of the solution. NOTE: Each correct answer is worth one point.
+2026-06-10 19:54:12 | Q64 | A,B | When configuring code scanning with CodeQL, what are the two options for specifying additional queries? Each correct answer presents part of the solution.
+2026-08-29 09:00:40 | Q4 | A | What colour is the sky on a clear day?
+2026-08-29 09:00:53 | Q7 | A | clear day?
+2026-08-29 09:01:00 | Q8 | A | What colour is the sky on a clear da
+2026-08-29 09:01:17 | Q9 | A,C | Which of these elements are considered a metal by the Per Please select three options only.
+2026-08-29 09:01:29 | Q10 | A,C | Which of these elements are considered a metal by the Per Please select three options only.
+2026-08-29 09:01:59 | Q12 | A,C | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-08-29 09:02:05 | Q13 | A,C,D | Which of these elements are considered a metal by the Periodic Table?
+2026-08-29 09:02:12 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table?
+2026-08-29 09:02:21 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table?
+2026-08-29 09:03:51 | Q2 | A,E | Which of these elements are considered a noble gas by the Periodic Table? Please select three options.
+2026-08-29 09:04:10 | Q2 | A,C,D | Which of these elements are considered a metal by the Periodic Table? Please select three options only.
+2026-08-29 09:17:10 | Q81 | A | Can you see yourself in the video stream?
+2026-08-29 09:24:31 | Q1 | A | Rate your level of proficiency in preparing agent architecture and SDLC processes, including integrating agents into the software development lifecycle (SDLC), defining boundaries between planning, reasoning, and action, and configuring observability and control for autonomous agents.
+2026-08-29 09:25:55 | Q1 | B | You need to implement agent2 to meet the technical requirements. How should you complete the YAML configuration? To answer, select the appropriate options in this answer area.
+2026-08-29 09:26:06 | Q2 | A,E | While upgrading App1, the agent identifies 47 issues, including a security vulnerability, and 46 API incompatibilities across different projects. Which two actions are unsafe to delegate to the agent and require human involvement? Each correct answer presents a complete solution.
+2026-08-29 09:26:22 | Q2 | A,E | While upgrading App1, the agent identifies 47 issues, including a security vulnerability, and 46 API incompatibilities across different projects. Which two actions are unsafe to delegate to the agent and require human involvement? Each correct answer presents a complete solution. NOTE: Each correct selection is worth one point.
+2026-08-29 09:26:36 | Q2 | A,E | While upgrading App1, the agent identifies 47 issues, including a security vulnerability, and 46 API incompatibilities across different projects.
+2026-08-29 09:26:42 | Q3 | A | You need to make changes to repo1 to support the planned changes for the agents.
+2026-08-29 09:27:07 | Q3 | C | You need to make changes to repo1 to support the planned changes for the agents. What should you modify?
+2026-08-29 09:28:47 | Q1 | C | You need to implement agent2 to meet the technical requirements. How should you complete the YAML configuration? To answer, select the appropriate options in the answer area. NOTE: Each correct selection is worth one point.
+2026-08-29 09:29:06 | Q2 | A,E | While upgrading App1, the agent identifies 47 issues, including a security vulnerability, and 46 API incompatibilities across different projects. Which two actions are unsafe to delegate to the agent and require human involvement? Each correct answer presents a complete solution.
+2026-08-29 09:29:23 | Q2 | A,E | While upgrading App1, the agent identifies 47 issues, including a security vulnerability, and 46 API incompatibilities across different projects. Which two actions are unsafe to delegate to the agent and require human involvement? Each correct answer presents a complete solution.
+2026-08-29 09:29:31 | Q2 | A,E | While upgrading App1, the agent identifies 47 issues, including a security vulnerability, and 46 API incompatibilities across different projects. Which two actions are unsafe to delegate to the agent and require human involvement? Each correct answer presents a complete solution.
+2026-08-29 09:29:39 | Q3 | C | You need to make changes to repo1 to support the planned changes for the agents.
+2026-08-29 09:31:16 | Q6 | D | Before App1 is upgraded, you need to verify each individual upgrade step and whether all tests have passed. Which file should you use?
+2026-08-29 09:32:26 | Q6 | B | Before App1 is upgraded, you need to verify each individual upgrade step and whether all tests have passed. Which file should you use?
+2026-08-29 09:33:08 | Q7 | C | You need to make changes to repo1 to support the planned changes for the developers. What should you modify?
+2026-08-29 09:33:15 | Q7 | A | You need to make changes to repo1 to support the planned changes for the developers. What should you modify?
+2026-08-29 09:33:59 | Q7 | A | You need to make changes to repo1 to support the planned changes for the developers. What should you modify? A. .vscode/mcp.json B. <project>/mcp/server.json C. .vscode/settings.json D. .github/agent/*.agent.md
+2026-08-29 09:35:11 | Q6 | A | ...before App1 is upgraded, you need to verify each individual upgrade step and whether all tests have passed. Which file should you use?
+2026-08-29 09:37:45 | Q6 | B | Before App1 is upgraded, you need to verify each individual upgrade step and whether all tests have passed. Which file should you use?
+2026-08-29 09:37:54 | Q6 | D | Before App1 is upgraded, you need to verify each individual upgrade step and whether all tests have passed.Which file should you use?
+2026-08-29 09:38:01 | Q6 | D | Before App1 is upgraded, you need to verify each individual upgrade step and whether all tests have passed. Which file should you use?
+2026-08-29 09:38:09 | Q6 | B | Before App1 is upgraded, you need to verify each individual upgrade step and whether all tests have passed. Which file should you use?
+2026-08-29 09:38:16 | Q6 | B | Before App1 is upgraded, you need to verify each individual upgrade step and whether all tests have passed. Which file should you use?
+2026-08-29 09:38:25 | Q6 | B | Before App1 is upgraded, you need to verify each individual upgrade step and whether all tests have passed. Which file should you use?
+2026-08-29 09:38:51 | Q7 | A,B,C,D | You need to make changes to repo1 to support the planned changes to the developers. What should you modify?
+2026-08-29 09:39:01 | Q7 | D | You need to make changes to repo1 to support the planned changes for the developers. What should you modify?
+2026-08-29 09:39:08 | Q7 | D | You need to make changes to repo1 to support the planned changes for the developers. What should you modify?
+2026-08-29 09:39:34 | Q7 | D | You need to make changes to repo1 to support the planned changes for the developers. What should you modify?
+2026-08-29 09:42:15 | Q6 | B | Which file should you use?
+2026-08-29 09:42:55 | Q7 | A | You need to make changes to repo1 to support the planned changes for the developers. What should you modify?
+2026-08-29 09:43:19 | Q8 | B | You are evaluating the logs of the multi-agent workflow in repo2. For each of the following statements, select Yes if the statement is true. Otherwise, select No. The GitHub MCP server is enabled for the agent sessions.
+2026-08-29 09:47:00 | Q10 | D | You have a GitHub repository that uses the GitHub Copilot coding agent to run agent plans for assigned issues.
+2026-08-29 09:47:09 | Q10 | D | You have a GitHub repository that uses the GitHub Copilot coding agent to run agent plans for assigned issues. You discover that some issues contain ambiguous implementation steps. You need to reduce the likelihood that Copilot executes plans based on ambiguous implementation steps. What should you do?
+2026-08-29 09:47:22 | Q10 | D | You have a GitHub repository that uses the GitHub Copilot coding agent to run agent plans for assigned issues.You discover that some issues contain ambiguous implementation steps.You need to reduce the likelihood that Copilot executes plans based on ambiguous implementation steps.What should you do?A. Add a copilot-setup-steps.yml file to preinstall dependencies in the agent environment.B. Mention @copilot in a pull request comment to request changes after the plan runs.C. Add comments to the issues after assigning the issues to the agent.D. Add acceptance criteria and directions to the issues before assigning the issues to the agent.
+2026-08-29 09:47:50 | Q11 | A | You have a GitHub Enterprise Cloud Organization that uses GitHub Actions for CI/CD.
+2026-08-29 09:48:38 | Q12 | D | 
+2026-08-29 09:48:50 | Q12 | D | You use the GitHub Copilot CLI in a developer terminal.
+2026-08-29 09:51:48 | Q14 | C | You have a GitHub repository that uses three GitHub Copilot coding agents named agent1, agent2, and agent3.
+2026-08-29 09:52:00 | Q14 | C | You have a GitHub repository that uses three GitHub Copilot coding agents named agent1, agent2, and agent3.
+2026-08-29 09:52:08 | Q14 | C | You have a GitHub repository that uses three GitHub Copilot coding agents named agent1, agent2, and agent3.During structured evaluation runs, agent1 frequently returns Markdown narratives instead of a machine-parsable result.You need to ensure that agent1 consistently returns only a predefined JSON structure without affecting the output of the other agents.Which file should you modify?
+2026-08-29 09:52:15 | Q14 | C | You have a GitHub repository that uses three GitHub Copilot coding agents named agent1, agent2, and agent3.
+2026-08-29 09:52:46 | Q14 | C | You have a GitHub repository that uses three GitHub Copilot coding agents named agent1, agent2, and agent3.During structured evaluation runs, agent1 frequently returns Markdown narratives instead of a machine-parsable result.You need to ensure that agent1 consistently returns only a predefined JSON structure without affecting the output of the other agents.Which file should you modify?
+2026-08-29 09:52:52 | Q14 | C | You have a GitHub repository that uses three GitHub Copilot coding agents named agent1, agent2, and agent3. During structured evaluation runs, agent1 frequently returns Markdown narratives instead of a machine-parsable result. You need to ensure that agent1 consistently returns only a predefined JSON structure without affecting the output of the other agents. Which file should you modify?
+2026-08-29 09:53:02 | Q14 | B | You have a GitHub repository that uses three GitHub Copilot coding agents named agent1, agent2, and agent3. During structured evaluation runs, agent1 frequently returns Markdown narratives instead of a machine-parsable result. You need to ensure that agent1 consistently returns only a predefined JSON structure without affecting the output of the other agents. Which file should you modify?
+2026-08-29 09:55:41 | Q16 | C | You have a GitHub repository that uses GitHub Copilot code review on pull requests.
+2026-08-29 09:56:01 | Q16 | B | You have a GitHub repository that uses GitHub Copilot code review on pull requests.
+2026-08-29 09:56:21 | Q16 | C | You have a GitHub repository that uses GitHub Copilot code review on pull requests. You plan to add repository-wide code review guidance that will apply to all files. You need Copilot code review to consistently apply the guidance during pull request reviews. What should you do?
+2026-08-29 09:56:29 | Q16 | B | You have a GitHub repository that uses GitHub Copilot code review on pull requests. You plan to add repository-wide code review guidance that will apply to all files. You need Copilot code review to consistently apply the guidance during pull request reviews. What should you do?
+2026-08-29 09:56:55 | Q16 | B | You have a GitHub repository that uses GitHub Copilot code review on pull requests. You plan to add repository-wide code review guidance that will apply to all files. You need Copilot code review to consistently apply the guidance during pull request reviews. What should you do?
+2026-08-29 09:57:02 | Q16 | A | You have a GitHub repository that uses GitHub Copilot code review on pull requests. You plan to add repository-wide code review guidance that will apply to all files. You need Copilot code review to consistently apply the guidance during pull request reviews. What should you do?
+2026-08-29 09:57:13 | Q16 | C | You have a GitHub repository that uses GitHub Copilot code review on pull requests.
+2026-08-29 09:57:38 | Q16 | B | You have a GitHub repository that uses GitHub Copilot code review on pull requests. You plan to add repository-wide code review guidance that will apply to all files. You need Copilot code review to consistently apply the guidance during pull request reviews. What should you do?
+2026-08-29 09:57:47 | Q16 | C | You have a GitHub repository that uses GitHub Copilot code review on pull requests. You plan to add repository-wide code review guidance that will apply to all files. You need Copilot code review to consistently apply the guidance during pull request reviews. What should you do? A. Modify the .github/pull_request_template.md file. B. Create a .github/instructions/copilot.instructions.md file. C. Create a .github/copilot-instructions.md file. D. Update the instructions in the .github/agents/*.agent files.
+2026-08-29 10:14:31 | Q17 | B,C | You have a GitHub Copilot coding agent that has completed a pull request for a security fix in your repository. Before merging, you need to evaluate the quality of the agent's work by using both automated evaluation signals and human review. You review the session log and the pull request. What are two automated security scanning signals available for the pull request? Each correct answer presents a complete solution. NOTE: Each correct selection is worth one point. A. linting errors from the repository's CI pipeline configured in GitHub Actions B. CodeQL findings that identify security vulnerabilities in the generated code C. dependency alerts that identify vulnerable package versions in the repository D. the median time to merge metric reported on the Copilot usage metrics dashboard E. the detection of hardcoded secrets, such as API keys and tokens
+2026-08-29 10:15:27 | Q18 | D | You are analyzing the following agent logs.
+2026-08-29 10:15:39 | Q18 | D | You are analyzing the following agent logs.
+2026-08-29 10:16:05 | Q18 | D | You are analyzing the following agent logs.
+2026-08-29 10:16:16 | Q18 | D | You are analyzing the following agent logs.
+2026-08-29 10:16:26 | Q18 | D | You are analyzing the following agent logs.
+2026-08-29 10:16:50 | Q18 | D | You are analyzing the following agent logs.
+2026-08-29 10:17:11 | Q18 | B | You are analyzing the following agent logs.
+2026-08-29 10:17:22 | Q18 | D | You are analyzing the following agent logs.
+2026-08-29 10:17:29 | Q19 | C | Exam Progress a GitHub Enterprise repository that uses the GitHub Copilot coding agent and opens draft pull requests for assigned issues. Evaluation results show that the agent repeatedly opens pull requests that modify .github/workflows/*.yml to bypass failing checks instead of fixing the underlying code. You need to ensure that the agent fixes the underlying code instead of bypassing the failing checks. What should you do? A. Start the GitHub Copilot CLI by using --allow-all. B. Disable GitHub Actions workflows for pull requests created by the agent. C. Create a branch ruleset. D. Update the .gitignore file.
+2026-08-29 10:17:39 | Q19 | C | You have a GitHub Enterprise repository that uses the GitHub Copilot coding agent and opens draft pull requests for assigned issues. Evaluation results show that the agent repeatedly opens pull requests that modify .github/workflows/*.yml to bypass failing checks instead of fixing the underlying code. You need to ensure that the agent fixes the underlying code instead of bypassing the failing checks. What should you do? A. Start the GitHub Copilot CLI by using --allow-all. B. Disable GitHub Actions workflows for pull requests created by the agent. C. Create a branch ruleset. D. Update the .gitignore file.
+2026-08-29 10:19:16 | Q20 | D | A team assigns an issue to the GitHub Copilot coding agent by using the following one-line description: Fix the login bug. Copilot creates a pull request, but the pull request is missing changes and has an incorrect scope. How should you resolve the issue?
+2026-08-29 10:19:27 | Q20 | D | A team assigns an issue to the GitHub Copilot coding agent by using the following one-line description: Fix the login bug. Copilot creates a pull request, but the pull request is missing changes and has an an incorrect scope. How should you resolve the issue?
+2026-08-29 10:19:36 | Q20 | D | A team assigns an issue to the GitHub Copilot coding agent by using the following one-line description: Fix the login bug.
+2026-08-29 10:20:54 | Q21 | D | You have a GitHub Actions workflow that runs two jobs named agent-plan and agent-implement on pull requests. The agent-plan job generates an implementation plan that downstream jobs must consume, but the job currently writes the plan only to the console. You need to capture the implementation plan as a step output and configure the workflow so that downstream jobs can reference the output. How should you configure the workflow? To answer, select the appropriate options in the answer area. NOTE: Each correct selection is worth one point.
+2026-08-29 10:29:16 | Q24 | D | You have a GitHub Enterprise repository that runs an autonomous agent by using a GitHub Actions workflow. The workflow has the following jobs:agent-run that generates trace.json and plan.mdreview that waits for human approval before continuingdeploy that uses the outputs from agent-runYou need to make the files inspectable in the GitHub Actions UI and ensure that the files are available to the review and deploy jobs.What should you do in the workflow?
+2026-08-29 10:29:24 | Q24 | D | You have a GitHub Enterprise repository that runs an autonomous agent by using a GitHub Actions workflow. The workflow has the following jobs:
+2026-08-29 10:29:34 | Q24 | D | You have a GitHub Enterprise repository that runs an autonomous agent by using a GitHub Actions workflow. The workflow has the following jobs:
+2026-08-29 10:29:42 | Q24 | D | You have a GitHub Enterprise repository that runs an autonomous agent by using a GitHub Actions workflow. The workflow has the following jobs:
+2026-08-29 10:29:51 | Q24 | D | You have a GitHub Enterprise repository that runs an autonomous agent by using a GitHub Actions workflow. The workflow has the following jobs:
+2026-08-29 10:30:00 | Q24 | D | You have a GitHub Enterprise repository that runs an autonomous agent by using a GitHub Actions workflow. The workflow has the following jobs: - agent-run that generates trace.json and plan.md - review that waits for human approval before continuing - deploy that uses the outputs from agent-run You need to make the files inspectable in the GitHub Actions UI and ensure that the files are available to the review and deploy jobs. What should you do in the workflow?
+2026-08-29 10:30:11 | Q24 | D | You have a GitHub Enterprise repository that runs an autonomous agent by using a GitHub Actions workflow. The workflow has the following jobs:
+2026-08-29 10:30:49 | Q24 | D | You have a GitHub Enterprise repository that runs an autonomous agent by using a GitHub Actions workflow. The workflow has the following jobs:
+2026-08-29 10:30:58 | Q24 | D | You have a GitHub Enterprise repository that runs an autonomous agent by using a GitHub Actions workflow. The workflow has the following jobs:
+2026-08-29 10:31:08 | Q24 | D | You have a GitHub Enterprise repository that runs an autonomous agent by using a GitHub Actions workflow. The workflow has the following jobs:
+2026-08-29 10:31:24 | Q24 | D | You have a GitHub Enterprise repository that runs an autonomous agent by using a GitHub Actions workflow. The workflow has the following jobs:
+2026-08-29 10:31:32 | Q25 | C | You have a GitHub repository that uses GitHub Actions to run an autonomous agent job. The job summarizes a pull request and posts the summary as a pull request comment.Your company stores required configuration values, such as JOB_NAME and RUNNER, as organization-level configuration variables and exposes them in workflows by using the vars context.You discover that the agent job runs on push events and creates comments that are NOT tied to a pull request.You need to ensure that the agent job runs only when the workflow run is triggered by a pull request. The solution must keep the job name and runner selection configured by using variables.What should you do in the workflow?
+2026-08-29 10:31:43 | Q25 | C | You have a GitHub repository that uses GitHub Actions to run an autonomous agent job. The job summarizes a pull request and posts the summary as a pull request comment.
+2026-08-29 10:31:53 | Q25 | C | You have a GitHub repository that uses GitHub Actions to run an autonomous agent job. The job summarizes a pull request and posts the summary as a pull request comment.
+2026-08-29 10:32:04 | Q25 | C | You have a GitHub repository that uses GitHub Actions to run an autonomous agent job. The job summarizes a pull request and posts the summary as a pull request comment.
+2026-08-29 10:33:02 | Q25 | C | You have a GitHub repository that uses GitHub Actions to run an autonomous agent job. The job summarizes a pull request and posts the summary as a pull request comment. Your company stores required configuration values, such as JOB_NAME and RUNNER, as organization-level configuration variables and exposes them in workflows by using the vars context. You discover that the agent job runs on push events and creates comments that are NOT tied to a pull request. You need to ensure that the agent job runs only when the workflow run is triggered by a pull request. The solution must keep the job name and runner selection configured by using variables. What should you do in the workflow?
+2026-08-29 10:34:04 | Q26 | B,D | Your company uses GitHub Copilot custom agents in Microsoft Visual Studio Code. The company also uses the Copilot coding agent on GitHub issues. You have a file named .planner.agent.md that defines an agent named planner. planner has tools set to ['search', 'read', 'fetch']. There are explicit instructions NOT to write or modify any code. The file also defines a handoff labeled Start implementation to an agent named Implementer and sets send to false. Developers report that after the planner agent produces a plan, implementation sometimes starts immediately in the same conversation.
+2026-08-29 10:35:40 | Q18 | A | You have a file named `planner.agent.md` that defines an agent named `planner`. `planner` has tools set to ['search', 'read', 'fetch']. There are explicit instructions NOT to write or modify any code. The file also defines a handoff labeled `runImplementation` to an agent named `implementer` and sets `send` to `false`.
+2026-08-29 10:36:43 | Q26 | B,D | Developers report that after the planner agent produces a plan, implementation sometimes starts immediately in the same conversation, and code changes appear without an explicit agent switch. When Copilot-created pull requests stall, maintainers review the pull request timeline and session logs. Several stalled sessions show outbound network commands blocked by a firewall, and the repositories do NOT contain a .github/copilot-instructions.md file. For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+2026-08-29 10:37:13 | Q26 | B | Developers report that after the planner agent produces a plan, implementation sometimes starts immediately in the same conversation, and code changes appear without an explicit agent switch. When Copilot-created pull requests stall, maintainers review the pull request timeline and session logs. Several stalled sessions show outbound network commands blocked by a firewall, and the repositories do NOT contain a .github/copilot-instructions.md file. For each of the following statements, select Yes if the statement is true. Otherwise, select No. Statements The configuration of the planner agent explicitly prevents code changes from being produced in the same conversation. The planner agent is violating its allowed tools by attempting internet access, and removing search will resolve the issue. Adding a repository-level .github/copilot-instructions.md file that requires the agent to run tests
+2026-08-29 10:37:25 | Q26 | B | Your company uses GitHub Copilot custom agents in Microsoft Visual Studio Code.
+2026-08-29 10:38:04 | Q26 | A,C | The company also uses the Copilot coding agent on GitHub issues.
+2026-08-29 10:38:21 | Q26 | B | ['search', 'read', 'fetch']. There are explicit instructions NOT to write or modify any code. The file also defines a handoff labeled Start Implementation to an agent named Implementer and sets send to false. Developers report that after the planner agent produces a plan, implementation sometimes starts immediately in the same conversation, and code changes appear without an explicit agent switch. When Copilot-created pull requests stall, maintainers review the pull request timeline and session logs. Several stalled sessions show outbound network commands blocked by a firewall, and the repositories do NOT contain a .github/copilot-instructions.md file. Answer Area: The configuration of the planner agent explicitly prevents code changes from being produced in the same conversation. The planner agent is violating its allowed tools by attempting internet access, and removing search will resolve the issue. Adding a repository-level .github/copilot-instructions.md file that requires the agent to run tests and linters will mitigate the stalled pull request that has a failing CI anti-pattern.
+2026-08-29 10:39:33 | Q27 | A | Your team uses a remote GitHub Model Context Protocol (MCP) server for workflows in the software development life cycle (SDLC).
+2026-08-29 10:40:14 | Q27 | D | Your team uses a remote GitHub Model Context Protocol (MCP) server for workflows in the software development life cycle (SDLC). You need to commit a workspace-scoped MCP configuration to ensure that GitHub Copilot can connect to the GitHub-hosted MCP endpoint and authenticate by using a GitHub personal access token (PAT). How should you complete the mcp.json configuration file? To answer, drag the appropriate values to the correct targets. Each value may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content. NOTE: Each correct selection is worth one point.
+2026-08-29 10:40:24 | Q28 | C | You have a private GitHub repository that has Copilot memory enabled. Several developers who have write access to the repository make changes across multiple branches, including creating some pull requests that are later closed without merging. Your team needs to understand how GitHub Copilot ensures that only task-relevant, up-to-date information influences code suggestions, even when older memories exist. How does Copilot manage memories?
+2026-08-29 10:41:06 | Q28 | C | You have a private GitHub repository that has Copilot memory enabled.
+2026-08-29 10:41:25 | Q28 | C | You have a private GitHub repository that has Copilot memory enabled. Several developers who have write access to the repository make changes across multiple branches, including creating some pull requests that are later closed without merging. Your team needs to understand how GitHub Copilot ensures that only task-relevant, up-to-date information influences code suggestions, even when older memories exist. How does Copilot manage memories?
+2026-08-29 10:42:29 | Q30 | D | You have a GitHub repository that uses the GitHub Copilot coding agent.The agent is assigned to a long-running issue and has already opened a draft pull request linked to the issue. The pull request timeline shows Copilot started work, and the pull request description shows periodic status updates.After 70 minutes, the pull request stops receiving new commits, and the agent session log indicates that the session has timed out. In a pull request comment thread, the agent then proposes changes that no longer match the latest repository guidance.You need to resume execution in a way that reestablishes the correct context and produces new commits in the existing draft pull request.What should you do?
+2026-08-29 10:42:51 | Q30 | D | You have a GitHub repository that uses the GitHub Copilot coding agent.
+2026-08-29 10:44:41 | Q31 | A,C,D | You need to persist task progress and decisions as durable artifacts and ensure that the reviewers can verify what the agent did during and after execution by using GitHub as the system of record.
+2026-08-29 10:45:16 | Q32 | A | You have a GitHub Enterprise Cloud Organization that uses the GitHub Copilot coding agent.
+2026-08-29 10:46:24 | Q32 | A | You have a GitHub Enterprise Cloud Organization that uses the GitHub Copilot coding agent. Copilot creates a draft pull request for an assigned issue, and the pull request timeline shows Copilot started work. After 70 minutes, the agent session log stops updating, and the pull request body status stops changing. You need to restart the agent so that it continues the task from the issue context and produces new commits to the existing draft pull request. What should you do?
+2026-08-29 10:46:36 | Q32 | A | You have a GitHub Enterprise Cloud Organization that uses the GitHub Copilot coding agent.Copilot creates a draft pull request for an assigned issue, and the pull request timeline shows Copilot started work.After 70 minutes, the agent session log stops updating, and the pull request body status stops changing.You need to restart the agent so that it continues the task from the issue context and produces new commits to the existing draft pull request.What should you do?
+2026-08-29 10:46:56 | Q32 | A | You have a GitHub Enterprise Cloud Organization that uses the GitHub Copilot coding agent.Copilot creates a draft pull request for an assigned issue, and the pull request timeline shows Copilot started work.After 70 minutes, the agent session log stops updating, and the pull request body status stops changing.You need to restart the agent so that it continues the task from the issue context and produces new commits to the existing draft pull request.What should you do?
+2026-08-29 10:47:07 | Q33 | D | You have a GitHub Enterprise Cloud repository that uses the GitHub Copilot coding agent.
+2026-08-29 10:47:17 | Q33 | D | You have a GitHub Enterprise Cloud repository that uses the GitHub Copilot coding agent.
+2026-08-29 10:47:56 | Q33 | D | You have a GitHub Enterprise Cloud repository that uses the GitHub Copilot coding agent.
+2026-08-29 10:48:16 | Q33 | D | You have a GitHub Enterprise Cloud repository that uses the GitHub Copilot coding agent.Engineers assign issues to Copilot, and Copilot creates draft pull requests. The engineers start tasks either by assigning issues on github.com or by using GitHub Copilot Chat in an IDE. Reviewers request updates by leaving pull request comments.You discover that sometimes, Copilot uses outdated requirements after a reviewer posts an updated instruction in a pull request comment, and, in several cases, Copilot fails to resume work from the comment.You need to ensure that iteration requests are applied to the correct pull request session and are processed consistently.What should you do?A. Ensure that the agent has write access to the repository. Instruct the reviewer to mention @github in the task comments.B. Ensure that the agent has write access to the repository. Instruct the reviewer to unassign and reassign the original issue to Copilot.C. Start a new task from Copilot Chat in the IDE. Instruct the reviewer to mention @github in the task comments.D. Ensure that the reviewer has write access to the repository. Instruct the reviewer to mention @copilot in the pull request comments.
+2026-08-29 10:48:24 | Q33 | D | You have a GitHub Enterprise Cloud repository that uses the GitHub Copilot coding agent.Engineers assign issues to Copilot, and Copilot creates draft pull requests. The engineers start tasks either by assigning issues on github.com or by using GitHub Copilot Chat in an IDE. Reviewers request updates by leaving pull request comments.You discover that sometimes, Copilot uses outdated requirements after a reviewer posts an updated instruction in a pull request comment, and, in several cases, Copilot fails to resume work from the comment.You need to ensure that iteration requests are applied to the correct pull request session and are processed consistently.What should you do?
+2026-08-29 10:48:40 | Q34 | B | In Microsoft Visual Studio Code, you are using GitHub Copilot Chat to generate documentation for a new feature. Earlier in the day, you used Copilot Chat extensively for an unrelated refactoring task. You discover that the Copilot responses for the new documentation task are influenced by the earlier conversation. You need Copilot to focus only on the current task and avoid using prior conversational context. The solution must NOT affect other conversations. What should you do?
+2026-08-29 10:48:53 | Q34 | B | In Microsoft Visual Studio Code, you are using GitHub Copilot Chat to generate documentation for a new feature.
+2026-08-29 10:49:01 | Q35 | C | You have a GitHub Actions workflow that runs GitHub Copilot-driven integration tests across multiple jobs. You need to persist the agent memory/state so that it remains available across the jobs. What should you do?
+2026-08-29 10:49:19 | Q35 | C | You have a GitHub Actions workflow that runs GitHub Copilot-driven integration tests across multiple jobs.
+2026-08-29 10:49:42 | Q35 | C | You have a GitHub Actions workflow that runs GitHub Copilot-driven integration tests across multiple jobs. You need to persist the agent memory/state so that it remains available across the jobs. What should you do?
+2026-08-29 10:49:56 | Q36 | A | You have a GitHub Actions workflow that starts multiple agent jobs in parallel.
+2026-08-29 10:51:23 | Q36 | C | You have a GitHub Actions workflow that starts multiple agent jobs in parallel. You need to prevent two runs in the same job from executing simultaneously on the same branch. The solution must ensure, at most, one running instance and one pending instance per branch. What should you add to the job?
+2026-08-29 10:51:59 | Q36 | A | You have a GitHub Actions workflow that starts multiple agent jobs in parallel. You need to prevent two runs in the same job from executing simultaneously on the same branch. The solution must ensure, at most, one running instance and one pending instance per branch. What should you add to the job?
+2026-08-29 10:52:07 | Q37 | B | You have a GitHub Actions workflow that runs a multi-agent job. Each agent uploads its output as a workflow artifact. A completed workflow run produces unexpected code changes, and the job logs do NOT show the agents' intermediate outputs. You need to retrieve the agents' captured outputs from the completed run for post-hoc analysis. What should you do in GitHub Actions? A. Rerun the workflow with debug logging enabled. B. Download the workflow artifacts from the run summary page. C. Enable step-level masking for secrets in the workflow. D. Review the repository's commit history for the run.
+2026-08-29 10:52:19 | Q37 | B | You have a GitHub Actions workflow that runs a multi-agent job. Each agent uploads its output as a workflow artifact.A completed workflow run produces unexpected code changes, and the job logs do NOT show the agents' intermediate outputs.You need to retrieve the agents' captured outputs from the completed run for post-hoc analysis.What should you do in GitHub Actions?
+2026-08-29 10:53:06 | Q38 | A | You discover that when multiple Copilot sessions push updates to the same pull request branch in quick succession, multiple workflow runs execute concurrently. You need to enable parallel workflow executions across different pull request branches. How should you configure workflow-level concurrency? To answer, select the appropriate options in the answer area. NOTE: Each correct selection is worth one point.
+2026-08-29 10:53:30 | Q38 | A | You discover that when multiple Copilot sessions push updates to the same pull request branch in quick succession, multiple workflow runs execute concurrently. You need to enable parallel workflow executions across different pull request branches. How should you configure workflow-level concurrency? To answer, select the appropriate options in the answer area.
+2026-08-29 10:53:46 | Q36 | A | You have a GitHub Actions workflow that starts multiple agent jobs in parallel.
+2026-08-29 10:53:53 | Q39 | C | You have a multi-agent GitHub Actions workflow that uploads review artifacts for each run. You discover that some workflow run artifacts are being deleted manually. You need to use your organization's audit log data to identify which user deleted the artifacts. Which audit log search filter should you use?
+2026-08-29 10:54:00 | Q39 | C | You have a multi-agent GitHub Actions workflow that uploads review artifacts for each run.
+2026-08-29 10:54:06 | Q39 | C | You have a multi-agent GitHub Actions workflow that uploads review artifacts for each run.
+2026-08-29 10:54:14 | Q40 | D | You have multiple GitHub Copilot coding agents that run tasks concurrently.
+2026-08-29 10:54:34 | Q41 | C | You have multiple GitHub Copilot coding agents that run tasks concurrently. You live stream the session log output and see the following. * agent-execution (ID 987654321) Run ./scripts/agent-run.sh [agent] Starting task: Clean up infra configs [agent] Executing step: Remove unused files rm -rf /infra Error: Command blocked by policy Reason: destructive_operation_detected [agent] Escalating to human review... * Run agent task X Process completed with exit code 1 X agent-execution failed What is a possible cause of the error?
+2026-08-29 10:54:45 | Q41 | C | You have multiple GitHub Copilot coding agents that run tasks concurrently.
+2026-08-29 10:55:00 | Q41 | C | You have multiple GitHub Copilot coding agents that run tasks concurrently. You live stream the session log output and see the following.* agent-execution (ID 987654321)Run ./scripts/agent-run.sh[agent] Starting task: Clean up infra configs[agent] Executing step: Remove unused filesrm -rf /infraError: Command blocked by policyReason: destructive_operation_detected[agent] Escalating to human review...* Run agent taskX Process completed with exit code 1X agent-execution failedWhat is a possible cause of the error?
+2026-08-29 10:57:14 | Q43 | B | You have a GitHub Copilot coding agent named Orchestrator that runs a multi-phase workflow with subagents:
+2026-08-29 10:57:26 | Q43 | D | Summarizer includes the following YAML frontmatter:
+2026-08-29 10:57:35 | Q43 | B | You have a GitHub Copilot coding agent named Orchestrator that runs a multi-phase workflow with subagents:
+2026-08-29 10:57:45 | Q43 | B | You have a GitHub Copilot coding agent named Orchestrator that runs a multi-phase workflow composed of the following subagents:
+2026-08-29 10:57:54 | Q44 | B | You have a GitHub repository that contains an agent named Orchestrator. Orchestrator delegates tasks to specialized subagents:
+2026-08-29 10:58:05 | Q44 | B | You have a GitHub repository that contains an agent named Orchestrator. Orchestrator delegates work to the following specialized subagents:
+2026-08-29 10:59:09 | Q44 | B | You have a GitHub repository that contains an agent named Orchestrator. Orchestrator delegates work to the following specialized subagents:
+2026-08-29 11:00:02 | Q45 | B,D | A developer switches to a branch named branch1 where the agent file does NOT exist. In the same session, the developer switches to a user profile named profile1. profile1 contains a custom agent file named release-notes.agent.md that has user-invokable set to false. For each of the following statements, select Yes if the statement is true. Otherwise, select No. NOTE: Each correct selection is worth one point. Statements: When the developer uses the default profile on main, the workspace release-notes agent will appear in the agents dropdown. When the developer is on branch1, the workspace version of the release-notes agent will be available in the agents dropdown. When the developer switches to profile1, the user profile release-notes agent will appear in the agents dropdown.
+2026-08-29 11:00:21 | Q45 | A | ... at .github/agents/release-notes.agent.md. A developer switches to a branch named branch1 where the agent file does NOT exist. In the same session, the developer switches to a user profile named profile1. profile1 contains a custom agent file named release-notes.agent.md that has user-invokable set to false. For each of the following statements, select Yes if the statement is true. Otherwise, select No. NOTE: Each correct selection is worth one point. Statements: When the developer uses the default profile on main, the workspace release-notes agent will appear in the agents dropdown. When the developer is on branch1, the workspace version of the release-notes agent will be available in the agents dropdown. When the developer switches to profile1, the user profile release-notes agent will appear in the agents dropdown.
+2026-08-29 11:01:57 | Q48 | A | You have a GitHub repository that uses the GitHub Copilot coding agent and supports hooks stored under .github/hooks/*.json. The repository contains a PowerShell script at scripts/escalate-to-human.ps1.
+2026-08-29 11:02:06 | Q48 | A | You have a GitHub repository that uses the GitHub Copilot coding agent and supports hooks stored under .github/hooks/*.json. The repository contains a PowerShell script at scripts/escalate-to-human.ps1.You need to ensure that a hook runs before any tool execution and invokes the escalation script.Which hooks configuration should you use?
+2026-08-29 11:02:13 | Q48 | A | .github/hooks/+.json. The repository contains a PowerShell script at scripts/escalate-to-human.ps1. You need to ensure that a hook runs before any tool execution and invokes the escalation script. Which hooks configuration should you use?
+2026-08-29 11:02:35 | Q49 | D | You have a GitHub repository that uses the GitHub Copilot coding agent.
+2026-08-29 11:02:42 | Q49 | D | You have a GitHub repository that uses the GitHub Copilot coding agent. Developers need the Copilot coding agent to call an internal dependency-scanning API during its run. The API requires an access token. You need to ensure that the Copilot coding agent can use the token during execution without accessing the repository's Actions secrets and variables. The solution must prevent exposing the token in plaintext. What should you do? A. Store the token in a repository custom instructions file. B. Store the token in the agent configuration file. C. Add the token as a secret in the Copilot environment. D. Add the token as an Actions repository secret.
+2026-08-29 11:02:52 | Q50 | C | You have a GitHub repository that uses the GitHub Copilot coding agent. The repository uses strict branch protections on the main branch.
+2026-08-29 11:03:06 | Q50 | C | You have a GitHub repository that uses the GitHub Copilot coding agent. The repository uses strict branch protections on the main branch.You maintain a long-lived branch named release/1.4 that has different dependencies and CI checks.You need the agent to create a hotfix that is implemented and validated against the release/1.4 branch. The solution must prevent the agent from basing its work on main.What should you do?
+2026-08-29 11:03:49 | Q47 | B | You have a GitHub repository that uses a custom GitHub Copilot coding agent defined in the rollout-bot.agent.md file.You need to update a workflow so that agent-profile changes can be rolled back by reverting a single commit and rerunning the workflow. The workflow must check out the exact commit being deployed and apply the agent profile from the repository at that commit.How should you complete the workflow? To answer, drag the appropriate values to the correct targets. Each value may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.NOTE: Each correct selection is worth one point.
+2026-08-29 11:05:00 | Q47 | B,D | You have a GitHub repository that uses a custom GitHub Copilot coding agent defined in the rollout-bot.agent.md file.
